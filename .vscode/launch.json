@@ -13,7 +13,7 @@
         "-ct",
         "-si",
         "-td",
-        "./.vscode/triggerdata.txt",
+        "./triggerdata.txt",
         "war2json",
         "./build.w3x",
         "./map"
@@ -31,7 +31,7 @@
         "-ct",
         "-si",
         "-td",
-        "./.vscode/triggerdata.txt",
+        "./triggerdata.txt",
         "json2war",
         "./map",
         "./build.w3x"
