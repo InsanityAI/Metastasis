@@ -1,1 +1,8 @@
-{"name":"Chooser","contentType":"TRIGGER_SCRIPTED","description":"","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "Chooser",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

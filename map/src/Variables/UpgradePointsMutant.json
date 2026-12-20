@@ -1,1 +1,10 @@
-{"name":"UpgradePointsMutant","contentType":"VARIABLE","type":"real","isArray":false,"arrayLength":1,"isInitialized":true,"initialValue":"0.00"}
+{
+  "name": "UpgradePointsMutant",
+  "contentType": "VARIABLE",
+  "type": "real",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": true,
+  "initialValue": "0.00"
+}

@@ -1,1 +1,8 @@
-{"name":"TrackingDevice","contentType":"TRIGGER_SCRIPTED","description":"","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "TrackingDevice",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

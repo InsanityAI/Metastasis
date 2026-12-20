@@ -1,1 +1,8 @@
-{"name":"DroneSwarm","contentType":"TRIGGER_SCRIPTED","description":"","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "DroneSwarm",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

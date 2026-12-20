@@ -1,1 +1,8 @@
-{"name":"PersonnelUpgradeDialog","contentType":"TRIGGER_SCRIPTED","description":"","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "PersonnelUpgradeDialog",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

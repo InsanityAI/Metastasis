@@ -1,1 +1,8 @@
-{"name":"ST10ExplorerAid","contentType":"TRIGGER_SCRIPTED","description":"","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "ST10ExplorerAid",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

@@ -1,1 +1,10 @@
-{"name":"Warp7","contentType":"VARIABLE","type":"integervar","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Warp7",
+  "contentType": "VARIABLE",
+  "type": "integervar",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

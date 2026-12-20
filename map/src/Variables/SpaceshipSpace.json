@@ -1,1 +1,10 @@
-{"name":"SpaceshipSpace","contentType":"VARIABLE","type":"unit","isArray":true,"arrayLength":14,"isInitialized":false,"initialValue":""}
+{
+  "name": "SpaceshipSpace",
+  "contentType": "VARIABLE",
+  "type": "unit",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 14,
+  "isInitialized": false,
+  "initialValue": ""
+}

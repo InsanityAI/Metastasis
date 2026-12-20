@@ -1,1 +1,10 @@
-{"name":"ExplosiveBarrelGroup","contentType":"VARIABLE","type":"group","isArray":true,"arrayLength":25,"isInitialized":false,"initialValue":""}
+{
+  "name": "ExplosiveBarrelGroup",
+  "contentType": "VARIABLE",
+  "type": "group",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 25,
+  "isInitialized": false,
+  "initialValue": ""
+}

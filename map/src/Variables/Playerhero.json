@@ -1,1 +1,10 @@
-{"name":"Playerhero","contentType":"VARIABLE","type":"unit","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Playerhero",
+  "contentType": "VARIABLE",
+  "type": "unit",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

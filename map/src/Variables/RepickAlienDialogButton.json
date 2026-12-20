@@ -1,1 +1,10 @@
-{"name":"RepickAlienDialogButton","contentType":"VARIABLE","type":"button","isArray":true,"arrayLength":2,"isInitialized":false,"initialValue":""}
+{
+  "name": "RepickAlienDialogButton",
+  "contentType": "VARIABLE",
+  "type": "button",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 2,
+  "isInitialized": false,
+  "initialValue": ""
+}

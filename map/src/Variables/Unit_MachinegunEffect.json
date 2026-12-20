@@ -1,1 +1,10 @@
-{"name":"Unit_MachinegunEffect","contentType":"VARIABLE","type":"effect","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Unit_MachinegunEffect",
+  "contentType": "VARIABLE",
+  "type": "effect",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

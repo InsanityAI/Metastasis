@@ -1,1 +1,8 @@
-{"name":"AndroidUpgrade","contentType":"TRIGGER_SCRIPTED","description":"udg_HiddenAndroid_TKDamageDone","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "AndroidUpgrade",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "udg_HiddenAndroid_TKDamageDone",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

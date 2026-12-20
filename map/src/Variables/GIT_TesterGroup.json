@@ -1,1 +1,10 @@
-{"name":"GIT_TesterGroup","contentType":"VARIABLE","type":"force","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "GIT_TesterGroup",
+  "contentType": "VARIABLE",
+  "type": "force",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

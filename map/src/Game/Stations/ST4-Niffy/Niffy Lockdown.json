@@ -1,1 +1,8 @@
-{"name":"Niffy Lockdown","contentType":"TRIGGER_SCRIPTED","description":"-14525\r\n-7230","isEnabled":false,"runOnMapInit":false,"script":""}
+{
+  "name": "Niffy Lockdown",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "-14525\r\n-7230",
+  "isEnabled": false,
+  "runOnMapInit": false,
+  "script": ""
+}

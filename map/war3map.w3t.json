@@ -1,1 +1,4691 @@
-{"original":{},"custom":{"I000:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I001:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I002:pghe":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A00B"},{"id":"istr","type":"int","level":0,"column":0,"value":40},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"iuse","type":"int","level":0,"column":0,"value":2}],"I003:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A00C"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I004:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Aadm"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A00D"},{"id":"ilvo","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":10},{"id":"iuse","type":"int","level":0,"column":0,"value":5}],"I005:mnst":[{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A00F"},{"id":"iusa","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":20}],"I006:pspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A00E"},{"id":"iuse","type":"int","level":0,"column":0,"value":10},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":15}],"I007:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I008:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I009:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00A:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00B:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00C:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00D:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00E:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00F:bspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A066"},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00G:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Abrf"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A00Y"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00H:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Aam2"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A00Z"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00I:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A010"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"icid","type":"string","level":0,"column":0,"value":"Asp4"}],"I00J:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A010"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"icid","type":"string","level":0,"column":0,"value":"Asp3"}],"I00K:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Acrs"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A014"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00L:ankh":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A015"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"icid","type":"string","level":0,"column":0,"value":"AIhe"}],"I00M:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACam"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A018"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":420}],"I00N:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Abgm"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A019"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"isst","type":"int","level":0,"column":0,"value":60},{"id":"istr","type":"int","level":0,"column":0,"value":60}],"I00O:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Sbsk"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A01A"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00P:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"PowerUp"},{"id":"icid","type":"string","level":0,"column":0,"value":"AChx"}],"I00Q:pgma":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"icid","type":"string","level":0,"column":0,"value":"A01B"},{"id":"iabi","type":"string","level":0,"column":0,"value":"A01B"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"iuse","type":"int","level":0,"column":0,"value":2},{"id":"istr","type":"int","level":0,"column":0,"value":25}],"I00R:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A01D"},{"id":"iuse","type":"int","level":0,"column":0,"value":7},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":20},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"}],"I00S:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACcr"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A08E"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":15}],"I00T:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"PowerUp"},{"id":"ipow","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":90}],"I00U:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Arpl"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A01G,Adt1"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":15}],"I00V:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACcw"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A024"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00W:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Sca1"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A025"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":180}],"I00X:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I00Y:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I00Z:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I010:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"PowerUp"},{"id":"ipow","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":4}],"I011:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I012:bspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A09P,A02R"},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I013:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"ihtp","type":"int","level":0,"column":0,"value":999999},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I014:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Aam2"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A031"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0}],"I015:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Acri"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A03W"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I016:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Aam2"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A040"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0}],"I017:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Afbb"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A048"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":20},{"id":"iuse","type":"int","level":0,"column":0,"value":4}],"I018:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"ihtp","type":"int","level":0,"column":0,"value":999999},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I019:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Sca1"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A04C"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"isst","type":"int","level":0,"column":0,"value":300}],"I01A:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"PowerUp"},{"id":"ipow","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":30}],"I01B:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"ihtp","type":"int","level":0,"column":0,"value":999999},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I01C:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"PowerUp"},{"id":"ipow","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":80}],"I01D:pspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A054"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"icid","type":"string","level":0,"column":0,"value":"AIhe"},{"id":"istr","type":"int","level":0,"column":0,"value":40}],"I01E:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I01F:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Abgm"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A05N"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"isst","type":"int","level":0,"column":0,"value":60}],"I01G:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I01H:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A094"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"ihtp","type":"int","level":0,"column":0,"value":999999},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01I:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A05W"},{"id":"ihtp","type":"int","level":0,"column":0,"value":999999},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"ipaw","type":"int","level":0,"column":0,"value":0}],"I01J:bspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A05X"},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I01K:hslv":[{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A05Y"},{"id":"igol","type":"int","level":0,"column":0,"value":0}],"I01L:mnsf":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AImz"},{"id":"igol","type":"int","level":0,"column":0,"value":0}],"I01M:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACbz"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A062"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":40},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0}],"I01N:pghe":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A064"},{"id":"istr","type":"int","level":0,"column":0,"value":30},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"icid","type":"string","level":0,"column":0,"value":"A064"}],"I01O:pghe":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06N"},{"id":"istr","type":"int","level":0,"column":0,"value":300},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"icid","type":"string","level":0,"column":0,"value":"A064"}],"I01P:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06O"},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":180},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01Q:pspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06P"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":180},{"id":"ilev","type":"int","level":0,"column":0,"value":0}],"I01R:pghe":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06Q"},{"id":"istr","type":"int","level":0,"column":0,"value":300},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"icid","type":"string","level":0,"column":0,"value":"ACes"},{"id":"iuse","type":"int","level":0,"column":0,"value":0}],"I01S:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06S"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"ilvo","type":"int","level":0,"column":0,"value":10},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01T:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06T"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"ilvo","type":"int","level":0,"column":0,"value":10},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01U:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A06V"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"ilvo","type":"int","level":0,"column":0,"value":10},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01V:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A075"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"ilvo","type":"int","level":0,"column":0,"value":10},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01W:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A07B"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"ilvo","type":"int","level":0,"column":0,"value":10},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01X:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"ACad"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A07C"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"ilvo","type":"int","level":0,"column":0,"value":10},{"id":"ilev","type":"int","level":0,"column":0,"value":8}],"I01Y:ankh":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A07I"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"icid","type":"string","level":0,"column":0,"value":"AIhe"}],"I01Z:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Assk"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A07R"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":180},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"ilev","type":"int","level":0,"column":0,"value":8},{"id":"iper","type":"int","level":0,"column":0,"value":0}],"I020:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I021:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I022:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Sch5"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A07Z"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I023:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Abun"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A080"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I024:hslv":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A086"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":1}],"I025:pinv":[{"id":"iabi","type":"string","level":0,"column":0,"value":"A088"},{"id":"iuse","type":"int","level":0,"column":0,"value":3},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"istr","type":"int","level":0,"column":0,"value":15},{"id":"isst","type":"int","level":0,"column":0,"value":0}],"I026:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Aam2"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A089"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0}],"I027:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Abun"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"iabi","type":"string","level":0,"column":0,"value":"A08Y"},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1}],"I028:will":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iuse","type":"int","level":0,"column":0,"value":1},{"id":"iabi","type":"string","level":0,"column":0,"value":"A08Z"}],"I029:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"iper","type":"int","level":0,"column":0,"value":0},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I02A:stel":[{"id":"iabi","type":"string","level":0,"column":0,"value":"AIpz"},{"id":"ihtp","type":"int","level":0,"column":0,"value":120},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ilev","type":"int","level":0,"column":0,"value":7},{"id":"isto","type":"int","level":0,"column":0,"value":3},{"id":"isst","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":0}],"I02X:bspd":[{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A09N,A09M"},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"ihtp","type":"int","level":0,"column":0,"value":50},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"icid","type":"string","level":0,"column":0,"value":"A09N"},{"id":"iusa","type":"int","level":0,"column":0,"value":1}],"I02B:hlst":[{"id":"iabi","type":"string","level":0,"column":0,"value":""},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"ipaw","type":"int","level":0,"column":0,"value":0},{"id":"isel","type":"int","level":0,"column":0,"value":0},{"id":"icla","type":"string","level":0,"column":0,"value":"PowerUp"},{"id":"ipow","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":180}],"I02C:will":[{"id":"icid","type":"string","level":0,"column":0,"value":"Ahea"},{"id":"igol","type":"int","level":0,"column":0,"value":0},{"id":"iabi","type":"string","level":0,"column":0,"value":"A0A6"},{"id":"iuse","type":"int","level":0,"column":0,"value":0},{"id":"idrp","type":"int","level":0,"column":0,"value":1},{"id":"istr","type":"int","level":0,"column":0,"value":180},{"id":"icla","type":"string","level":0,"column":0,"value":"Miscellaneous"},{"id":"ilev","type":"int","level":0,"column":0,"value":8},{"id":"iper","type":"int","level":0,"column":0,"value":0}]}}
+{
+  "original": {},
+  "custom": {
+    "I000": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I001": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I002": {
+      "originalId": "pghe",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00B"
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 40
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        }
+      }
+    },
+    "I003": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00C"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I004": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Aadm"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00D"
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 5
+          }
+        }
+      }
+    },
+    "I005": {
+      "originalId": "mnst",
+      "modifications": {
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00F"
+          }
+        },
+        "iusa": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 20
+          }
+        }
+      }
+    },
+    "I006": {
+      "originalId": "pspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00E"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 15
+          }
+        }
+      }
+    },
+    "I007": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I008": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I009": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00A": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00B": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00C": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00D": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00E": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00F": {
+      "originalId": "bspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A066"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00G": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abrf"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00Y"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00H": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Aam2"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A00Z"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00I": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A010"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Asp4"
+          }
+        }
+      }
+    },
+    "I00J": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A010"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Asp3"
+          }
+        }
+      }
+    },
+    "I00K": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Acrs"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A014"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00L": {
+      "originalId": "ankh",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A015"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIhe"
+          }
+        }
+      }
+    },
+    "I00M": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACam"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A018"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 420
+          }
+        }
+      }
+    },
+    "I00N": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abgm"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A019"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 60
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 60
+          }
+        }
+      }
+    },
+    "I00O": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Sbsk"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A01A"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00P": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PowerUp"
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AChx"
+          }
+        }
+      }
+    },
+    "I00Q": {
+      "originalId": "pgma",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A01B"
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A01B"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 25
+          }
+        }
+      }
+    },
+    "I00R": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A01D"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 20
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        }
+      }
+    },
+    "I00S": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACcr"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A08E"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 15
+          }
+        }
+      }
+    },
+    "I00T": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PowerUp"
+          }
+        },
+        "ipow": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 90
+          }
+        }
+      }
+    },
+    "I00U": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Arpl"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A01G,Adt1"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 15
+          }
+        }
+      }
+    },
+    "I00V": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACcw"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A024"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00W": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Sca1"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A025"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        }
+      }
+    },
+    "I00X": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00Y": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I00Z": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I010": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PowerUp"
+          }
+        },
+        "ipow": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 4
+          }
+        }
+      }
+    },
+    "I011": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I012": {
+      "originalId": "bspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A09P,A02R"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I013": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 999999
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I014": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Aam2"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A031"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I015": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Acri"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A03W"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I016": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Aam2"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A040"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I017": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Afbb"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A048"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 20
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 4
+          }
+        }
+      }
+    },
+    "I018": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 999999
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I019": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Sca1"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A04C"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 300
+          }
+        }
+      }
+    },
+    "I01A": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PowerUp"
+          }
+        },
+        "ipow": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 30
+          }
+        }
+      }
+    },
+    "I01B": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 999999
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I01C": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PowerUp"
+          }
+        },
+        "ipow": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 80
+          }
+        }
+      }
+    },
+    "I01D": {
+      "originalId": "pspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A054"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIhe"
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 40
+          }
+        }
+      }
+    },
+    "I01E": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01F": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abgm"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A05N"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 60
+          }
+        }
+      }
+    },
+    "I01G": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01H": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A094"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 999999
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01I": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A05W"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 999999
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01J": {
+      "originalId": "bspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A05X"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I01K": {
+      "originalId": "hslv",
+      "modifications": {
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A05Y"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01L": {
+      "originalId": "mnsf",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AImz"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01M": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACbz"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A062"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 40
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01N": {
+      "originalId": "pghe",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A064"
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 30
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A064"
+          }
+        }
+      }
+    },
+    "I01O": {
+      "originalId": "pghe",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06N"
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 300
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A064"
+          }
+        }
+      }
+    },
+    "I01P": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06O"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01Q": {
+      "originalId": "pspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06P"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01R": {
+      "originalId": "pghe",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06Q"
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 300
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACes"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I01S": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06S"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01T": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06T"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01U": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A06V"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01V": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A075"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01W": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A07B"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01X": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ACad"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A07C"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilvo": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        }
+      }
+    },
+    "I01Y": {
+      "originalId": "ankh",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A07I"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIhe"
+          }
+        }
+      }
+    },
+    "I01Z": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Assk"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A07R"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I020": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I021": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I022": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Sch5"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A07Z"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I023": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abun"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A080"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I024": {
+      "originalId": "hslv",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A086"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I025": {
+      "originalId": "pinv",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A088"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 15
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I026": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Aam2"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A089"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I027": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abun"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A08Y"
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I028": {
+      "originalId": "will",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A08Z"
+          }
+        }
+      }
+    },
+    "I029": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I02A": {
+      "originalId": "stel",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "AIpz"
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 120
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 7
+          }
+        },
+        "isto": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "isst": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I02X": {
+      "originalId": "bspd",
+      "modifications": {
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A09N,A09M"
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "ihtp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 50
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A09N"
+          }
+        },
+        "iusa": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "I02B": {
+      "originalId": "hlst",
+      "modifications": {
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ipaw": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "isel": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PowerUp"
+          }
+        },
+        "ipow": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        }
+      }
+    },
+    "I02C": {
+      "originalId": "will",
+      "modifications": {
+        "icid": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Ahea"
+          }
+        },
+        "igol": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iabi": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "A0A6"
+          }
+        },
+        "iuse": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "idrp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "istr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        },
+        "icla": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Miscellaneous"
+          }
+        },
+        "ilev": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 8
+          }
+        },
+        "iper": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    }
+  }
+}

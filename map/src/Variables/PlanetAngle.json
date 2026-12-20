@@ -1,1 +1,10 @@
-{"name":"PlanetAngle","contentType":"VARIABLE","type":"real","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "PlanetAngle",
+  "contentType": "VARIABLE",
+  "type": "real",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

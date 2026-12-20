@@ -1,1 +1,10 @@
-{"name":"AndroidRemoteID","contentType":"VARIABLE","type":"integer","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "AndroidRemoteID",
+  "contentType": "VARIABLE",
+  "type": "integer",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

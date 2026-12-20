@@ -1,1 +1,806 @@
-{"original":{"XTmx":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_200"}],"XTmp":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_629"}],"BTsc":[],"LTbr":[{"id":"bmis","type":"unreal","level":0,"column":0,"value":0.9},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1.4}],"LTbx":[],"LTbs":[]},"custom":{"B000:DTg5":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_146"},{"id":"bsuf","type":"string","level":0,"column":0,"value":""},{"id":"bfil","type":"string","level":0,"column":0,"value":"war3mapImported\\neX_Mech_Door_v114.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1.6},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0},{"id":"bshd","type":"string","level":0,"column":0,"value":""},{"id":"bptd","type":"string","level":0,"column":0,"value":""},{"id":"bptx","type":"string","level":0,"column":0,"value":""}],"B001:DTg5":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_147"},{"id":"bsuf","type":"string","level":0,"column":0,"value":"TRIGSTR_148"},{"id":"bfil","type":"string","level":0,"column":0,"value":"war3mapImported\\neX_Mech_Door_v114.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1.6},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0},{"id":"bshd","type":"string","level":0,"column":0,"value":""},{"id":"bfxr","type":"unreal","level":0,"column":0,"value":180},{"id":"bptx","type":"string","level":0,"column":0,"value":""},{"id":"bptd","type":"string","level":0,"column":0,"value":""}],"B003:DTrc":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_816"}],"B002:DTg5":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1650"},{"id":"bsuf","type":"string","level":0,"column":0,"value":"TRIGSTR_1651"},{"id":"bfil","type":"string","level":0,"column":0,"value":"none.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1.6},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0},{"id":"bshd","type":"string","level":0,"column":0,"value":""}],"B004:DTg5":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1652"},{"id":"bsuf","type":"string","level":0,"column":0,"value":"TRIGSTR_1653"},{"id":"bfil","type":"string","level":0,"column":0,"value":"none.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1.6},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0},{"id":"bshd","type":"string","level":0,"column":0,"value":""},{"id":"bfxr","type":"unreal","level":0,"column":0,"value":180}],"B005:LTbr":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1751"},{"id":"bgpm","type":"string","level":0,"column":0,"value":"Doodads\\Terrain\\LordaeronTree\\LordaeronTree.mdl"},{"id":"btxi","type":"int","level":0,"column":0,"value":31},{"id":"btxf","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\LordaeronTree\\LordaeronSummerTree"},{"id":"bfil","type":"string","level":0,"column":0,"value":"Doodads\\Terrain\\LordaeronTree\\LordaeronTree.mdl"},{"id":"bvar","type":"int","level":0,"column":0,"value":10}],"B006:LTbr":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_864"},{"id":"bgpm","type":"string","level":0,"column":0,"value":"Doodads\\Terrain\\LordaeronTree\\LordaeronTree.mdl"},{"id":"btxi","type":"int","level":0,"column":0,"value":31},{"id":"btxf","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\LordaeronTree\\LordaeronSummerTree"},{"id":"bfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Gtree.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":3},{"id":"bmis","type":"unreal","level":0,"column":0,"value":2},{"id":"bdsn","type":"string","level":0,"column":0,"value":"TreeWallDeath"}],"B007:DTrc":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3526"},{"id":"bsuf","type":"string","level":0,"column":0,"value":"TRIGSTR_3527"},{"id":"bfil","type":"string","level":0,"column":0,"value":"Doodads\\LordaeronSummer\\Terrain\\LoardaeronRockChunks\\LoardaeronRockChunks.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":0.9},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0.7}],"B008:DTrx":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3884"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1.5},{"id":"bmis","type":"unreal","level":0,"column":0,"value":1.5}],"B009:Volc":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4359"},{"id":"bfil","type":"string","level":0,"column":0,"value":"flerderp.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":0.05},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0.05}],"B00A:DTes":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4079"},{"id":"bvcg","type":"int","level":0,"column":0,"value":0},{"id":"bvcb","type":"int","level":0,"column":0,"value":30},{"id":"bfxr","type":"unreal","level":0,"column":0,"value":0}],"B00B:DTes":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4080"},{"id":"bvcg","type":"int","level":0,"column":0,"value":0},{"id":"bvcb","type":"int","level":0,"column":0,"value":30},{"id":"bptx","type":"string","level":0,"column":0,"value":"PathTextures\\10x10Simple.tga"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":5},{"id":"bmis","type":"unreal","level":0,"column":0,"value":3}],"B00C:DTes":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4084"},{"id":"bvcg","type":"int","level":0,"column":0,"value":0},{"id":"bvcb","type":"int","level":0,"column":0,"value":30},{"id":"bsuf","type":"string","level":0,"column":0,"value":"TRIGSTR_4085"},{"id":"bgpm","type":"string","level":0,"column":0,"value":"Units\\Creeps\\ForgottenOne\\ForgottenOneTent.mdl"},{"id":"bfil","type":"string","level":0,"column":0,"value":"Units\\Creeps\\ForgottenOne\\ForgottenOneTent.mdl"},{"id":"bmis","type":"unreal","level":0,"column":0,"value":0.3},{"id":"bvar","type":"int","level":0,"column":0,"value":1},{"id":"bmas","type":"unreal","level":0,"column":0,"value":0.7}],"B00D:LTex":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4630"},{"id":"bcpr","type":"int","level":0,"column":0,"value":0},{"id":"bmis","type":"unreal","level":0,"column":0,"value":1},{"id":"bdsn","type":"string","level":0,"column":0,"value":"MortarTeamDeath"},{"id":"bfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KMetalBarrel2.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1}],"B00E:LTex":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4631"},{"id":"bcpr","type":"int","level":0,"column":0,"value":0},{"id":"bmis","type":"unreal","level":0,"column":0,"value":1},{"id":"bdsn","type":"string","level":0,"column":0,"value":"MortarTeamDeath"},{"id":"bfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KMetalBarrel0.mdl"},{"id":"bvcg","type":"int","level":0,"column":0,"value":0},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1}],"B00F:LTex":[{"id":"bnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4632"},{"id":"bcpr","type":"int","level":0,"column":0,"value":0},{"id":"bmis","type":"unreal","level":0,"column":0,"value":1},{"id":"bdsn","type":"string","level":0,"column":0,"value":"MortarTeamDeath"},{"id":"bfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KMetalBarrel1.mdl"},{"id":"bmas","type":"unreal","level":0,"column":0,"value":1}]}}
+{
+  "original": {
+    "XTmx": {
+      "originalId": "XTmx",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_200"
+          }
+        }
+      }
+    },
+    "XTmp": {
+      "originalId": "XTmp",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_629"
+          }
+        }
+      }
+    },
+    "BTsc": {
+      "originalId": "BTsc",
+      "modifications": {}
+    },
+    "LTbr": {
+      "originalId": "LTbr",
+      "modifications": {
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.89999997615814
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.39999997615814
+          }
+        }
+      }
+    },
+    "LTbx": {
+      "originalId": "LTbx",
+      "modifications": {}
+    },
+    "LTbs": {
+      "originalId": "LTbs",
+      "modifications": {}
+    }
+  },
+  "custom": {
+    "B000": {
+      "originalId": "DTg5",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_146"
+          }
+        },
+        "bsuf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\neX_Mech_Door_v114.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.60000002384186
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bshd": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "bptd": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "bptx": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B001": {
+      "originalId": "DTg5",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_147"
+          }
+        },
+        "bsuf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_148"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\neX_Mech_Door_v114.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.60000002384186
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bshd": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "bfxr": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        },
+        "bptx": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "bptd": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B003": {
+      "originalId": "DTrc",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_816"
+          }
+        }
+      }
+    },
+    "B002": {
+      "originalId": "DTg5",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1650"
+          }
+        },
+        "bsuf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1651"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "none.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.60000002384186
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bshd": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B004": {
+      "originalId": "DTg5",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1652"
+          }
+        },
+        "bsuf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1653"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "none.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.60000002384186
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bshd": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "bfxr": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 180
+          }
+        }
+      }
+    },
+    "B005": {
+      "originalId": "LTbr",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1751"
+          }
+        },
+        "bgpm": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Doodads\\Terrain\\LordaeronTree\\LordaeronTree.mdl"
+          }
+        },
+        "btxi": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 31
+          }
+        },
+        "btxf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\LordaeronTree\\LordaeronSummerTree"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Doodads\\Terrain\\LordaeronTree\\LordaeronTree.mdl"
+          }
+        },
+        "bvar": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 10
+          }
+        }
+      }
+    },
+    "B006": {
+      "originalId": "LTbr",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_864"
+          }
+        },
+        "bgpm": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Doodads\\Terrain\\LordaeronTree\\LordaeronTree.mdl"
+          }
+        },
+        "btxi": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 31
+          }
+        },
+        "btxf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\LordaeronTree\\LordaeronSummerTree"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Gtree.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        },
+        "bdsn": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TreeWallDeath"
+          }
+        }
+      }
+    },
+    "B007": {
+      "originalId": "DTrc",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3526"
+          }
+        },
+        "bsuf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3527"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Doodads\\LordaeronSummer\\Terrain\\LoardaeronRockChunks\\LoardaeronRockChunks.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.89999997615814
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        }
+      }
+    },
+    "B008": {
+      "originalId": "DTrx",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3884"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.5
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.5
+          }
+        }
+      }
+    },
+    "B009": {
+      "originalId": "Volc",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4359"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "flerderp.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.05000000074506
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.05000000074506
+          }
+        }
+      }
+    },
+    "B00A": {
+      "originalId": "DTes",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4079"
+          }
+        },
+        "bvcg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bvcb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 30
+          }
+        },
+        "bfxr": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "B00B": {
+      "originalId": "DTes",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4080"
+          }
+        },
+        "bvcg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bvcb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 30
+          }
+        },
+        "bptx": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "PathTextures\\10x10Simple.tga"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 5
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        }
+      }
+    },
+    "B00C": {
+      "originalId": "DTes",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4084"
+          }
+        },
+        "bvcg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bvcb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 30
+          }
+        },
+        "bsuf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4085"
+          }
+        },
+        "bgpm": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Units\\Creeps\\ForgottenOne\\ForgottenOneTent.mdl"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Units\\Creeps\\ForgottenOne\\ForgottenOneTent.mdl"
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        },
+        "bvar": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        }
+      }
+    },
+    "B00D": {
+      "originalId": "LTex",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4630"
+          }
+        },
+        "bcpr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "bdsn": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "MortarTeamDeath"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\KMetalBarrel2.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "B00E": {
+      "originalId": "LTex",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4631"
+          }
+        },
+        "bcpr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "bdsn": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "MortarTeamDeath"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\KMetalBarrel0.mdl"
+          }
+        },
+        "bvcg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "B00F": {
+      "originalId": "LTex",
+      "modifications": {
+        "bnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4632"
+          }
+        },
+        "bcpr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "bmis": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "bdsn": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "MortarTeamDeath"
+          }
+        },
+        "bfil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\KMetalBarrel1.mdl"
+          }
+        },
+        "bmas": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    }
+  }
+}

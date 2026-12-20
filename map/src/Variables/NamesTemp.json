@@ -1,1 +1,10 @@
-{"name":"NamesTemp","contentType":"VARIABLE","type":"string","isArray":true,"arrayLength":12,"isInitialized":false,"initialValue":""}
+{
+  "name": "NamesTemp",
+  "contentType": "VARIABLE",
+  "type": "string",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 12,
+  "isInitialized": false,
+  "initialValue": ""
+}

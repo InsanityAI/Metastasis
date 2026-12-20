@@ -1,1 +1,8 @@
-{"name":"Phase Vortex","contentType":"TRIGGER_SCRIPTED","description":"Mad math","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "Phase Vortex",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "Mad math",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

@@ -1,1 +1,10 @@
-{"name":"Player_DeadKickVotes","contentType":"VARIABLE","type":"integer","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Player_DeadKickVotes",
+  "contentType": "VARIABLE",
+  "type": "integer",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

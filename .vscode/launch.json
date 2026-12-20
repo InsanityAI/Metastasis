@@ -2,43 +2,49 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "map2json",
-      "program": "patchwork-mapconverter",
+      "name": "Explode map",
+      "type": "node",
       "request": "launch",
       "runtimeExecutable": "npx",
-      "skipFiles": ["<node_internals>/**"],
-      "type": "node",
+      "program": "patchwork-mapconverter",
       "args": [
-        "-d",
-        "-ct",
-        "-si",
-        "-td",
-        "./.vscode/triggerdata.txt",
-        "-cse",
+        "-p",
+        "--ct",
+        "--td",
+        "triggerdata.txt",
+        "--si",
+        "--cod",
+        // "--chunkify",
+        "--cse",
         ".j",
-        "war2json",
-        "./build.w3x",
-        "./map"
+        "war2text",
+        "--chunk-size",
+        "5,5,0,0",
+        "build.w3x",
+        "map",
+        "--gtp",
+        "./profile.json"
       ]
     },
     {
+      "name": "Build Map",
       "type": "node",
       "request": "launch",
       "runtimeExecutable": "npx",
-      "name": "json2map",
-      "skipFiles": ["<node_internals>/**"],
       "program": "patchwork-mapconverter",
       "args": [
-        "-d",
-        "-ct",
-        "-si",
-        "-td",
-        "./.vscode/triggerdata.txt",
-        "-cse",
+        "--ct",
+        "--td",
+        "./triggerdata.txt",
+        "--si",
+        "--cod",
+        // "--chunkify",
+        "--cse",
         ".j",
-        "json2war",
-        "./map",
-        "./build.w3x"
+        "text2war",
+        "map",
+        "build.w3x",
+        "./profile.json"
       ]
     }
   ]

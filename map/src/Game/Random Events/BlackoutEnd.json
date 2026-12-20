@@ -1,1 +1,8 @@
-{"name":"BlackoutEnd","contentType":"TRIGGER_SCRIPTED","description":"Check if pod failz.","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "BlackoutEnd",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "Check if pod failz.",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

@@ -1,1 +1,10 @@
-{"name":"ParasiteUpgradingTo","contentType":"VARIABLE","type":"unitcode","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "ParasiteUpgradingTo",
+  "contentType": "VARIABLE",
+  "type": "unitcode",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

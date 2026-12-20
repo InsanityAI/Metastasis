@@ -1,1 +1,10 @@
-{"name":"GuardInvigorationAlly","contentType":"VARIABLE","type":"unit","isArray":true,"arrayLength":13,"isInitialized":false,"initialValue":""}
+{
+  "name": "GuardInvigorationAlly",
+  "contentType": "VARIABLE",
+  "type": "unit",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 13,
+  "isInitialized": false,
+  "initialValue": ""
+}

@@ -1,1 +1,10 @@
-{"name":"All_Dock_Filled","contentType":"VARIABLE","type":"boolean","isArray":true,"arrayLength":4,"isInitialized":false,"initialValue":""}
+{
+  "name": "All_Dock_Filled",
+  "contentType": "VARIABLE",
+  "type": "boolean",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 4,
+  "isInitialized": false,
+  "initialValue": ""
+}

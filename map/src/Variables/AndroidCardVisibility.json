@@ -1,1 +1,10 @@
-{"name":"AndroidCardVisibility","contentType":"VARIABLE","type":"fogmodifier","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "AndroidCardVisibility",
+  "contentType": "VARIABLE",
+  "type": "fogmodifier",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

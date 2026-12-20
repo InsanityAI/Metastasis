@@ -1,1 +1,330 @@
-{"original":{"Bphx":[],"Bspe":[],"Bdet":[],"BNic":[],"Bspl":[]},"custom":{"B002:BHab":[],"B003:Bssd":[],"B004:BHtc":[],"B005:Bfzy":[],"B006:Bcrs":[],"B007:BUau":[],"B008:BHab":[],"B009:BNpa":[],"B00A:Bbsk":[],"B00B:Bfae":[],"X000:XHbz":[],"B00C:BHds":[],"B00D:BNpi":[],"X001:XEtq":[],"B00E:BOvd":[],"B00F:BOvc":[],"B00G:BEar":[],"B00H:BNpa":[],"B00I:Bslo":[],"B00J:BNab":[],"B00K:BHbd":[],"B00L:Bfzy":[],"B000:Bmlt":[],"B001:BNms":[],"X002:XHbz":[],"B00M:BHbd":[],"B00N:BNbr":[],"B00O:BHds":[],"B00P:Bssd":[],"B00Q:BNsg":[],"B00R:Bfzy":[],"B00S:Bslo":[],"B00T:Blsh":[],"X003:Xclf":[],"B00U:BUau":[],"B00V:BNms":[],"B00W:BOwk":[],"B00X:BNms":[],"B00Y:BNvc":[],"B00Z:BNva":[],"X004:XNvc":[{"id":"fmsp","type":"int","level":0,"column":0,"value":100}],"B010:Bbsk":[],"B011:AEsd":[],"X005:XEsf":[],"B012:Boar":[],"B013:Bslo":[],"B014:BHab":[],"B015:BNef":[],"B016:Bslo":[],"B017:Bdcm":[],"B018:Bdcm":[],"B019:BOsf":[],"B01A:Bbsk":[],"B01B:Binv":[],"B01C:BNab":[],"B01D:Broa":[],"B01E:Bspe":[],"B01F:BNpa":[],"B01G:BNpa":[],"B01H:Bbsk":[],"B01I:BNsg":[],"B01J:BUau":[],"B01K:BUau":[],"B01L:BHds":[],"B01M:Bspl":[{"id":"fmho","type":"int","level":0,"column":0,"value":1}],"B01O:BNms":[],"B01N:BNba":[],"B01P:BEim":[{"id":"frac","type":"string","level":0,"column":0,"value":"human"}],"B01Q:Bvul":[],"B01R:Bspe":[]}}
+{
+  "original": {
+    "Bphx": {
+      "originalId": "Bphx",
+      "modifications": {}
+    },
+    "Bspe": {
+      "originalId": "Bspe",
+      "modifications": {}
+    },
+    "Bdet": {
+      "originalId": "Bdet",
+      "modifications": {}
+    },
+    "BNic": {
+      "originalId": "BNic",
+      "modifications": {}
+    },
+    "Bspl": {
+      "originalId": "Bspl",
+      "modifications": {}
+    }
+  },
+  "custom": {
+    "B002": {
+      "originalId": "BHab",
+      "modifications": {}
+    },
+    "B003": {
+      "originalId": "Bssd",
+      "modifications": {}
+    },
+    "B004": {
+      "originalId": "BHtc",
+      "modifications": {}
+    },
+    "B005": {
+      "originalId": "Bfzy",
+      "modifications": {}
+    },
+    "B006": {
+      "originalId": "Bcrs",
+      "modifications": {}
+    },
+    "B007": {
+      "originalId": "BUau",
+      "modifications": {}
+    },
+    "B008": {
+      "originalId": "BHab",
+      "modifications": {}
+    },
+    "B009": {
+      "originalId": "BNpa",
+      "modifications": {}
+    },
+    "B00A": {
+      "originalId": "Bbsk",
+      "modifications": {}
+    },
+    "B00B": {
+      "originalId": "Bfae",
+      "modifications": {}
+    },
+    "X000": {
+      "originalId": "XHbz",
+      "modifications": {}
+    },
+    "B00C": {
+      "originalId": "BHds",
+      "modifications": {}
+    },
+    "B00D": {
+      "originalId": "BNpi",
+      "modifications": {}
+    },
+    "X001": {
+      "originalId": "XEtq",
+      "modifications": {}
+    },
+    "B00E": {
+      "originalId": "BOvd",
+      "modifications": {}
+    },
+    "B00F": {
+      "originalId": "BOvc",
+      "modifications": {}
+    },
+    "B00G": {
+      "originalId": "BEar",
+      "modifications": {}
+    },
+    "B00H": {
+      "originalId": "BNpa",
+      "modifications": {}
+    },
+    "B00I": {
+      "originalId": "Bslo",
+      "modifications": {}
+    },
+    "B00J": {
+      "originalId": "BNab",
+      "modifications": {}
+    },
+    "B00K": {
+      "originalId": "BHbd",
+      "modifications": {}
+    },
+    "B00L": {
+      "originalId": "Bfzy",
+      "modifications": {}
+    },
+    "B000": {
+      "originalId": "Bmlt",
+      "modifications": {}
+    },
+    "B001": {
+      "originalId": "BNms",
+      "modifications": {}
+    },
+    "X002": {
+      "originalId": "XHbz",
+      "modifications": {}
+    },
+    "B00M": {
+      "originalId": "BHbd",
+      "modifications": {}
+    },
+    "B00N": {
+      "originalId": "BNbr",
+      "modifications": {}
+    },
+    "B00O": {
+      "originalId": "BHds",
+      "modifications": {}
+    },
+    "B00P": {
+      "originalId": "Bssd",
+      "modifications": {}
+    },
+    "B00Q": {
+      "originalId": "BNsg",
+      "modifications": {}
+    },
+    "B00R": {
+      "originalId": "Bfzy",
+      "modifications": {}
+    },
+    "B00S": {
+      "originalId": "Bslo",
+      "modifications": {}
+    },
+    "B00T": {
+      "originalId": "Blsh",
+      "modifications": {}
+    },
+    "X003": {
+      "originalId": "Xclf",
+      "modifications": {}
+    },
+    "B00U": {
+      "originalId": "BUau",
+      "modifications": {}
+    },
+    "B00V": {
+      "originalId": "BNms",
+      "modifications": {}
+    },
+    "B00W": {
+      "originalId": "BOwk",
+      "modifications": {}
+    },
+    "B00X": {
+      "originalId": "BNms",
+      "modifications": {}
+    },
+    "B00Y": {
+      "originalId": "BNvc",
+      "modifications": {}
+    },
+    "B00Z": {
+      "originalId": "BNva",
+      "modifications": {}
+    },
+    "X004": {
+      "originalId": "XNvc",
+      "modifications": {
+        "fmsp": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 100
+          }
+        }
+      }
+    },
+    "B010": {
+      "originalId": "Bbsk",
+      "modifications": {}
+    },
+    "B011": {
+      "originalId": "AEsd",
+      "modifications": {}
+    },
+    "X005": {
+      "originalId": "XEsf",
+      "modifications": {}
+    },
+    "B012": {
+      "originalId": "Boar",
+      "modifications": {}
+    },
+    "B013": {
+      "originalId": "Bslo",
+      "modifications": {}
+    },
+    "B014": {
+      "originalId": "BHab",
+      "modifications": {}
+    },
+    "B015": {
+      "originalId": "BNef",
+      "modifications": {}
+    },
+    "B016": {
+      "originalId": "Bslo",
+      "modifications": {}
+    },
+    "B017": {
+      "originalId": "Bdcm",
+      "modifications": {}
+    },
+    "B018": {
+      "originalId": "Bdcm",
+      "modifications": {}
+    },
+    "B019": {
+      "originalId": "BOsf",
+      "modifications": {}
+    },
+    "B01A": {
+      "originalId": "Bbsk",
+      "modifications": {}
+    },
+    "B01B": {
+      "originalId": "Binv",
+      "modifications": {}
+    },
+    "B01C": {
+      "originalId": "BNab",
+      "modifications": {}
+    },
+    "B01D": {
+      "originalId": "Broa",
+      "modifications": {}
+    },
+    "B01E": {
+      "originalId": "Bspe",
+      "modifications": {}
+    },
+    "B01F": {
+      "originalId": "BNpa",
+      "modifications": {}
+    },
+    "B01G": {
+      "originalId": "BNpa",
+      "modifications": {}
+    },
+    "B01H": {
+      "originalId": "Bbsk",
+      "modifications": {}
+    },
+    "B01I": {
+      "originalId": "BNsg",
+      "modifications": {}
+    },
+    "B01J": {
+      "originalId": "BUau",
+      "modifications": {}
+    },
+    "B01K": {
+      "originalId": "BUau",
+      "modifications": {}
+    },
+    "B01L": {
+      "originalId": "BHds",
+      "modifications": {}
+    },
+    "B01M": {
+      "originalId": "Bspl",
+      "modifications": {
+        "fmho": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "B01O": {
+      "originalId": "BNms",
+      "modifications": {}
+    },
+    "B01N": {
+      "originalId": "BNba",
+      "modifications": {}
+    },
+    "B01P": {
+      "originalId": "BEim",
+      "modifications": {
+        "frac": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "human"
+          }
+        }
+      }
+    },
+    "B01Q": {
+      "originalId": "Bvul",
+      "modifications": {}
+    },
+    "B01R": {
+      "originalId": "Bspe",
+      "modifications": {}
+    }
+  }
+}

@@ -1,1 +1,10 @@
-{"name":"Player_IsMasquerading","contentType":"VARIABLE","type":"boolean","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Player_IsMasquerading",
+  "contentType": "VARIABLE",
+  "type": "boolean",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

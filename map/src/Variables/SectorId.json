@@ -1,1 +1,10 @@
-{"name":"SectorId","contentType":"VARIABLE","type":"rect","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "SectorId",
+  "contentType": "VARIABLE",
+  "type": "rect",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

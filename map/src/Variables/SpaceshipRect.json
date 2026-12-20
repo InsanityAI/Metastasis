@@ -1,1 +1,10 @@
-{"name":"SpaceshipRect","contentType":"VARIABLE","type":"rect","isArray":true,"arrayLength":14,"isInitialized":false,"initialValue":""}
+{
+  "name": "SpaceshipRect",
+  "contentType": "VARIABLE",
+  "type": "rect",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 14,
+  "isInitialized": false,
+  "initialValue": ""
+}

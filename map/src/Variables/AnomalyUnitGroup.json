@@ -1,1 +1,10 @@
-{"name":"AnomalyUnitGroup","contentType":"VARIABLE","type":"group","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "AnomalyUnitGroup",
+  "contentType": "VARIABLE",
+  "type": "group",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

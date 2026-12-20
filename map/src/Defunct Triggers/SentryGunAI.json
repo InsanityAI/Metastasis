@@ -1,1 +1,8 @@
-{"name":"SentryGunAI","contentType":"TRIGGER_SCRIPTED","description":"","isEnabled":false,"runOnMapInit":false,"script":""}
+{
+  "name": "SentryGunAI",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "",
+  "isEnabled": false,
+  "runOnMapInit": false,
+  "script": ""
+}

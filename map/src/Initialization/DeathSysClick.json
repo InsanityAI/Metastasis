@@ -1,1 +1,8 @@
-{"name":"DeathSysClick","contentType":"TRIGGER_SCRIPTED","description":"Vote for the Metastasis death system.","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "DeathSysClick",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "Vote for the Metastasis death system.",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

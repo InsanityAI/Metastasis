@@ -1,1 +1,10 @@
-{"name":"PersonnelUpgrade_Research","contentType":"VARIABLE","type":"techcode","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "PersonnelUpgrade_Research",
+  "contentType": "VARIABLE",
+  "type": "techcode",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

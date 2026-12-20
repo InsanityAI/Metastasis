@@ -1,1 +1,5111 @@
-{"original":{},"custom":{"I000:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4279"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_304"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4280"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4293"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNChainLightning.blp"}],"I001:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_313"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_314"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_315"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2269"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNClusterRockets.blp"}],"I002:pghe":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4657"},{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_3316"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4726"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4129"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNScepterOfMastery.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I003:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_322"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_385"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2271"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNHeartOfAszune.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_325"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I004:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4658"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_328"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4727"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4130"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNHealingSpray.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I005:mnst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4659"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_333"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2558"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4728"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSpellSteal.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I006:pspd":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4660"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_341"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4729"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2294"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I007:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_378"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_379"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_380"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2274"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNFrostBolt.blp"}],"I008:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_416"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_417"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_418"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2275"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDrain.blp"}],"I009:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_441"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_442"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_443"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2438"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNWallOfFire.blp"}],"I00A:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_448"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_449"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_450"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2277"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNWispSplode.blp"}],"I00B:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_471"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_472"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_473"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2278"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNEngineeringUpgrade.blp"}],"I00C:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_479"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_480"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_481"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2279"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNVengeanceIncarnate.tga"}],"I00D:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_498"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_499"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_500"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2280"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNOrbofSlowness.blp"}],"I00E:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_505"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_506"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_507"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2281"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSpiritOfVengeance.blp"}],"I00F:bspd":[{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_162"},{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4661"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4662"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4596"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBoots.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclb","type":"int","level":0,"column":0,"value":200},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I00G:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4663"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_595"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4730"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4220"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNusp.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I00H:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4664"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_601"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4731"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4603"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclb","type":"int","level":0,"column":0,"value":200}],"I00I:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4665"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4732"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_758"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNkeycard.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1831"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I00J:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4666"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4733"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4208"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNkeycard.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1833"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I00K:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4667"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_741"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4734"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_743"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSentryWard.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Doodads\\Cinematic\\CameraProp\\CameraProp.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.4}],"I00L:ankh":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4790"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4791"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3632"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNOrcBattleStandard.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\BattleStandard\\BattleStandard.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.6}],"I00M:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4669"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_773"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4736"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3990"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSyringeStimpack.blp"},{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_780"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I00N:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4670"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_4737"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4738"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4597"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNFire.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\FusionBomb.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.4}],"I00O:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4671"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_820"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4739"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2286"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDizzy.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\DeathCoil\\DeathCoilMissile.mdl"},{"id":"iclr","type":"int","level":0,"column":0,"value":0},{"id":"iclg","type":"int","level":0,"column":0,"value":0}],"I00P:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_832"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_833"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_834"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNkeycard.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_835"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\SaveItem.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.5}],"I00Q:pgma":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4672"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2503"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4740"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNExpansion.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Battery9.mdl"}],"I00R:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4673"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3186"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4741"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4598"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNGrenadeF1.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\AcidBomb\\BottleMissile.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.6}],"I00S:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4674"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_852"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4742"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4505"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNStaffOfSanctuary.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\DemolisherFireMissile\\DemolisherFireMissile.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.4}],"I00T:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4800"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_881"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_882"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNIcon_Radar.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1850"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\SaveItem.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I00U:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4675"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2043"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4743"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4275"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNOrbPain.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\NecromancerMissile\\NecromancerMissile.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.5}],"I00V:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4676"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1245"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4744"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2291"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSentrygun.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\sentrygun.mdl"}],"I00W:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1265"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1263"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4745"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2877"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNChimaeraRoost.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\nightelf\\ChimaeraRoost\\ChimaeraRoost.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I00X:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1280"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1281"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1282"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_1283"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNInfernal.blp"}],"I00Y:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1304"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1305"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1306"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_1307"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNVillagerMan.blp"}],"I00Z:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1510"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1511"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1512"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_5184"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNAdvancedUnholyArmor.blp"}],"I010:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1639"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1640"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2154"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNIncinerate.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1642"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\SaveItem.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I011:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1691"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1692"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1693"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2447"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNPoisonArrow.blp"}],"I012:bspd":[{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_272"},{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4677"},{"id":"utip","type":"string","level":0,"column":0,"value":""},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_1710"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNUnholyAura.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\PirateHat.mdl"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1711"},{"id":"isca","type":"real","level":0,"column":0,"value":1.6}],"I013:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1748"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4746"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_1749"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNPenguin.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2339"},{"id":"ifil","type":"string","level":0,"column":0,"value":"units\\critters\\Penguin\\Penguin.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.5}],"I014:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_1820"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_602"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_603"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_605"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\ScaledSpanne.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0}],"I015:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4792"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2136"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4793"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2139"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNCheese.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\ThunderLizardEgg\\ThunderLizardEgg.mdl"}],"I016:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2164"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_610"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1821"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_1822"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\ScaledSpanne.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0}],"I017:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4679"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2300"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4748"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4863"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNAbsorbMagic.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\AbsorbMana\\AbsorbManaBirthMissile.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.85}],"I018:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2336"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_1747"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2338"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSheep.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2562"},{"id":"ifil","type":"string","level":0,"column":0,"value":"units\\critters\\Sheep\\Sheep.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.5}],"I019:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4681"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2369"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4749"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2372"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSlaughterhouse.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\undead\\Slaughterhouse\\Slaughterhouse.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I01A:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2380"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_2381"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2382"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSyringeStimpack.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2383"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\SaveItem.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I01B:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2559"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_2560"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2561"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBox.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3531"},{"id":"ifil","type":"string","level":0,"column":0,"value":"none.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.01}],"I01C:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2822"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_2823"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2824"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNAdvancedFlameTower.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2704"},{"id":"ifil","type":"string","level":0,"column":0,"value":"none.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I01D:pspd":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4682"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2725"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4750"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3927"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNNeutralManaShield.blp"}],"I01E:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2758"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2752"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_2759"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2754"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDwarvenLongRifle.blp"}],"I01F:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2965"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2963"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4751"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2972"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDoom.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Units\\Human\\Phoenix\\PhoenixEgg.mdl"},{"id":"iclr","type":"int","level":0,"column":0,"value":50},{"id":"iclg","type":"int","level":0,"column":0,"value":50},{"id":"iclb","type":"int","level":0,"column":0,"value":50}],"I01G:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_2992"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_2993"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_2994"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3084"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDispelMagic.blp"}],"I01H:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4683"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4752"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4307"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNDemolish.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1885"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\tomeBrown\\tomeBrown.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7}],"I01I:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_3085"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3086"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_3087"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3099"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSorceressAdept.blp"},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclb","type":"int","level":0,"column":0,"value":200}],"I01J:bspd":[{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_293"},{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4684"},{"id":"utip","type":"string","level":0,"column":0,"value":""},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3106"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBarkskin.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\SantaHat.mdl"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3107"}],"I01K:hslv":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4685"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3113"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4753"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3118"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\runicobject\\runicobject.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.6}],"I01L:mnsf":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4686"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4754"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3123"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\PotofGold\\PotofGold.mdl"},{"id":"iclr","type":"int","level":0,"column":0,"value":0},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDustOfAppearance.blp"}],"I01M:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4687"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3151"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4755"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4864"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNUsedSoulGem.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\human\\HumanTower\\HumanTower.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I01N:pghe":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4688"},{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_3347"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4756"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4865"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBoneChimes.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclr","type":"int","level":0,"column":0,"value":200}],"I01O:pghe":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_3315"},{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_4045"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4785"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3329"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNPriestAdept.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclr","type":"int","level":0,"column":0,"value":200}],"I01P:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4689"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3330"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4757"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4525"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNCriticalStrike.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\AcidBomb\\BottleMissile.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.4}],"I01Q:pspd":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4690"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3335"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4758"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3345"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNPotionOfRestoration.blp"}],"I01R:pghe":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4691"},{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_4871"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4759"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3349"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSentinel.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclr","type":"int","level":0,"column":0,"value":200}],"I01S:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4692"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3366"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4760"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4856"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNWispSplode.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclb","type":"int","level":0,"column":0,"value":125},{"id":"iclr","type":"int","level":0,"column":0,"value":125}],"I01T:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4693"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3386"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4761"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4857"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDisenchant.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclb","type":"int","level":0,"column":0,"value":125},{"id":"iclr","type":"int","level":0,"column":0,"value":125}],"I01U:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4694"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3660"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4762"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4858"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNLesserRejuvScroll.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclb","type":"int","level":0,"column":0,"value":125},{"id":"iclr","type":"int","level":0,"column":0,"value":125}],"I01V:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4695"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3472"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4763"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4859"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNEarthquake.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclb","type":"int","level":0,"column":0,"value":125},{"id":"iclr","type":"int","level":0,"column":0,"value":125},{"id":"iclg","type":"int","level":0,"column":0,"value":125}],"I01W:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4696"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3558"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4764"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4860"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNArcaniteArchitecture.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclb","type":"int","level":0,"column":0,"value":125},{"id":"iclr","type":"int","level":0,"column":0,"value":125}],"I01X:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4697"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3562"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4765"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4861"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNAcidBomb.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclb","type":"int","level":0,"column":0,"value":125},{"id":"iclr","type":"int","level":0,"column":0,"value":125}],"I01Y:ankh":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_749"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4766"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3635"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNArcaniteArmor.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\BattleStandard\\BattleStandard.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.6}],"I01Z:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4698"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3805"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4767"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4599"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNPlasmaRifle.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"units\\human\\WarWagon\\WarWagon_V1.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I020:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_3719"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3720"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_3721"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3722"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNThoriumArmor.blp"}],"I021:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_3741"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3742"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_3743"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3744"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNCripple.blp"}],"I022:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4699"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3844"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4768"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3846"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNMoonKey.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I023:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4700"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3852"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4769"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3855"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBloodKey.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I024:hslv":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4701"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3915"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4770"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_3917"},{"id":"ifil","type":"string","level":0,"column":0,"value":"Objects\\InventoryItems\\ThunderLizardEgg\\ThunderLizardEgg.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.6},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSnazzyPotion.blp"}],"I025:pinv":[{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_3935"},{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4702"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4771"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4299"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBanish.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I026:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_3960"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_1823"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_2165"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_2166"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\ScaledSpanne.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0}],"I027:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4703"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_4224"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4772"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4227"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNMagicalSentry.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I028:will":[{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4704"},{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4773"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4251"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNRingPurple.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I029:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4705"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4774"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4255"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNManaStone.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_4256"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2}],"I02A:stel":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4380"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fill-Me-Up Treasure Chest.mdl"},{"id":"ubpx","type":"int","level":0,"column":0,"value":0},{"id":"ubpy","type":"int","level":0,"column":0,"value":0},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_4381"},{"id":"isca","type":"real","level":0,"column":0,"value":0.7},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4382"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4383"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNImprovedBows.blp"}],"I02X:bspd":[{"id":"uhot","type":"string","level":0,"column":0,"value":"TRIGSTR_2711"},{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4591"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4592"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_5192"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNHeartOfAszune.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"buildings\\other\\WyvernCage\\WyvernCage.mdl"},{"id":"iclg","type":"int","level":0,"column":0,"value":200},{"id":"iclb","type":"int","level":0,"column":0,"value":200},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_4629"}],"I02B:hlst":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_4801"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_4802"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_4803"},{"id":"iico","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSpy.blp"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_4804"},{"id":"ifil","type":"string","level":0,"column":0,"value":"war3mapImported\\SaveItem.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.3}],"I02C:will":[{"id":"unam","type":"string","level":0,"column":0,"value":"TRIGSTR_5234"},{"id":"ides","type":"string","level":0,"column":0,"value":"TRIGSTR_5235"},{"id":"utip","type":"string","level":0,"column":0,"value":"TRIGSTR_5236"},{"id":"utub","type":"string","level":0,"column":0,"value":"TRIGSTR_5243"},{"id":"iico","type":"string","level":0,"column":0,"value":"Tex_Octacomb.blp"},{"id":"ifil","type":"string","level":0,"column":0,"value":"units\\human\\WarWagon\\WarWagon_V1.mdl"},{"id":"isca","type":"real","level":0,"column":0,"value":0.2},{"id":"iclr","type":"int","level":0,"column":0,"value":0},{"id":"iclg","type":"int","level":0,"column":0,"value":0},{"id":"iclb","type":"int","level":0,"column":0,"value":200}]}}
+{
+  "original": {},
+  "custom": {
+    "I000": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4279"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_304"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4280"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4293"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNChainLightning.blp"
+          }
+        }
+      }
+    },
+    "I001": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_313"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_314"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_315"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2269"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNClusterRockets.blp"
+          }
+        }
+      }
+    },
+    "I002": {
+      "originalId": "pghe",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4657"
+          }
+        },
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3316"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4726"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4129"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNScepterOfMastery.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I003": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_322"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_385"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2271"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNHeartOfAszune.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_325"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I004": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4658"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_328"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4727"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4130"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNHealingSpray.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I005": {
+      "originalId": "mnst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4659"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_333"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2558"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4728"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSpellSteal.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I006": {
+      "originalId": "pspd",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4660"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_341"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4729"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2294"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I007": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_378"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_379"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_380"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2274"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNFrostBolt.blp"
+          }
+        }
+      }
+    },
+    "I008": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_416"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_417"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_418"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2275"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDrain.blp"
+          }
+        }
+      }
+    },
+    "I009": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_441"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_442"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_443"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2438"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNWallOfFire.blp"
+          }
+        }
+      }
+    },
+    "I00A": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_448"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_449"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_450"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2277"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNWispSplode.blp"
+          }
+        }
+      }
+    },
+    "I00B": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_471"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_472"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_473"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2278"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNEngineeringUpgrade.blp"
+          }
+        }
+      }
+    },
+    "I00C": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_479"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_480"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_481"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2279"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNVengeanceIncarnate.tga"
+          }
+        }
+      }
+    },
+    "I00D": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_498"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_499"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_500"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2280"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNOrbofSlowness.blp"
+          }
+        }
+      }
+    },
+    "I00E": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_505"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_506"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_507"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2281"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSpiritOfVengeance.blp"
+          }
+        }
+      }
+    },
+    "I00F": {
+      "originalId": "bspd",
+      "modifications": {
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_162"
+          }
+        },
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4661"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4662"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4596"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBoots.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I00G": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4663"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_595"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4730"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4220"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNusp.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I00H": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4664"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_601"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4731"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4603"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        }
+      }
+    },
+    "I00I": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4665"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4732"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_758"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNkeycard.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1831"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I00J": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4666"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4733"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4208"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNkeycard.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1833"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I00K": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4667"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_741"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4734"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_743"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSentryWard.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Doodads\\Cinematic\\CameraProp\\CameraProp.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.40000000596046
+          }
+        }
+      }
+    },
+    "I00L": {
+      "originalId": "ankh",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4790"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4791"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3632"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNOrcBattleStandard.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\BattleStandard\\BattleStandard.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.60000002384186
+          }
+        }
+      }
+    },
+    "I00M": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4669"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_773"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4736"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3990"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSyringeStimpack.blp"
+          }
+        },
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_780"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I00N": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4670"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4737"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4738"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4597"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNFire.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\FusionBomb.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.40000000596046
+          }
+        }
+      }
+    },
+    "I00O": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4671"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_820"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4739"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2286"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDizzy.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\DeathCoil\\DeathCoilMissile.mdl"
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I00P": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_832"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_833"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_834"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNkeycard.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_835"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\SaveItem.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.5
+          }
+        }
+      }
+    },
+    "I00Q": {
+      "originalId": "pgma",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4672"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2503"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4740"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNExpansion.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Battery9.mdl"
+          }
+        }
+      }
+    },
+    "I00R": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4673"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3186"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4741"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4598"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNGrenadeF1.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\AcidBomb\\BottleMissile.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.60000002384186
+          }
+        }
+      }
+    },
+    "I00S": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4674"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_852"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4742"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4505"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNStaffOfSanctuary.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\DemolisherFireMissile\\DemolisherFireMissile.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.40000000596046
+          }
+        }
+      }
+    },
+    "I00T": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4800"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_881"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_882"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNIcon_Radar.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1850"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\SaveItem.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I00U": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4675"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2043"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4743"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4275"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNOrbPain.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\NecromancerMissile\\NecromancerMissile.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.5
+          }
+        }
+      }
+    },
+    "I00V": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4676"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1245"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4744"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2291"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSentrygun.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\sentrygun.mdl"
+          }
+        }
+      }
+    },
+    "I00W": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1265"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1263"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4745"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2877"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNChimaeraRoost.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\nightelf\\ChimaeraRoost\\ChimaeraRoost.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I00X": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1280"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1281"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1282"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1283"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNInfernal.blp"
+          }
+        }
+      }
+    },
+    "I00Y": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1304"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1305"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1306"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1307"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNVillagerMan.blp"
+          }
+        }
+      }
+    },
+    "I00Z": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1510"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1511"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1512"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5184"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNAdvancedUnholyArmor.blp"
+          }
+        }
+      }
+    },
+    "I010": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1639"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1640"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2154"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNIncinerate.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1642"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\SaveItem.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I011": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1691"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1692"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1693"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2447"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNPoisonArrow.blp"
+          }
+        }
+      }
+    },
+    "I012": {
+      "originalId": "bspd",
+      "modifications": {
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_272"
+          }
+        },
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4677"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1710"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNUnholyAura.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\PirateHat.mdl"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1711"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1.60000002384186
+          }
+        }
+      }
+    },
+    "I013": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1748"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4746"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1749"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNPenguin.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2339"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "units\\critters\\Penguin\\Penguin.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.5
+          }
+        }
+      }
+    },
+    "I014": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1820"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_602"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_603"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_605"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\ScaledSpanne.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I015": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4792"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2136"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4793"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2139"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNCheese.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\ThunderLizardEgg\\ThunderLizardEgg.mdl"
+          }
+        }
+      }
+    },
+    "I016": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2164"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_610"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1821"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1822"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\ScaledSpanne.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I017": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4679"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2300"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4748"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4863"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNAbsorbMagic.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\AbsorbMana\\AbsorbManaBirthMissile.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.85000002384186
+          }
+        }
+      }
+    },
+    "I018": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2336"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1747"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2338"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSheep.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2562"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "units\\critters\\Sheep\\Sheep.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.5
+          }
+        }
+      }
+    },
+    "I019": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4681"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2369"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4749"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2372"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSlaughterhouse.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\undead\\Slaughterhouse\\Slaughterhouse.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I01A": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2380"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2381"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2382"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSyringeStimpack.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2383"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\SaveItem.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I01B": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2559"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2560"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2561"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBox.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3531"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "none.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.00999999977648
+          }
+        }
+      }
+    },
+    "I01C": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2822"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2823"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2824"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNAdvancedFlameTower.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2704"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "none.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I01D": {
+      "originalId": "pspd",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4682"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2725"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4750"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3927"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNNeutralManaShield.blp"
+          }
+        }
+      }
+    },
+    "I01E": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2758"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2752"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2759"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2754"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDwarvenLongRifle.blp"
+          }
+        }
+      }
+    },
+    "I01F": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2965"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2963"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4751"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2972"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDoom.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Units\\Human\\Phoenix\\PhoenixEgg.mdl"
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 50
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 50
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 50
+          }
+        }
+      }
+    },
+    "I01G": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2992"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2993"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2994"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3084"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDispelMagic.blp"
+          }
+        }
+      }
+    },
+    "I01H": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4683"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4752"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4307"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNDemolish.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1885"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\tomeBrown\\tomeBrown.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        }
+      }
+    },
+    "I01I": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3085"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3086"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3087"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3099"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSorceressAdept.blp"
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        }
+      }
+    },
+    "I01J": {
+      "originalId": "bspd",
+      "modifications": {
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_293"
+          }
+        },
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4684"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3106"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBarkskin.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\SantaHat.mdl"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3107"
+          }
+        }
+      }
+    },
+    "I01K": {
+      "originalId": "hslv",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4685"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3113"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4753"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3118"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\runicobject\\runicobject.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.60000002384186
+          }
+        }
+      }
+    },
+    "I01L": {
+      "originalId": "mnsf",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4686"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4754"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3123"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\PotofGold\\PotofGold.mdl"
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDustOfAppearance.blp"
+          }
+        }
+      }
+    },
+    "I01M": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4687"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3151"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4755"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4864"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNUsedSoulGem.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\human\\HumanTower\\HumanTower.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I01N": {
+      "originalId": "pghe",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4688"
+          }
+        },
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3347"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4756"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4865"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBoneChimes.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        }
+      }
+    },
+    "I01O": {
+      "originalId": "pghe",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3315"
+          }
+        },
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4045"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4785"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3329"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNPriestAdept.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        }
+      }
+    },
+    "I01P": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4689"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3330"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4757"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4525"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNCriticalStrike.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\AcidBomb\\BottleMissile.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.40000000596046
+          }
+        }
+      }
+    },
+    "I01Q": {
+      "originalId": "pspd",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4690"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3335"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4758"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3345"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNPotionOfRestoration.blp"
+          }
+        }
+      }
+    },
+    "I01R": {
+      "originalId": "pghe",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4691"
+          }
+        },
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4871"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4759"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3349"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSentinel.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        }
+      }
+    },
+    "I01S": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4692"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3366"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4760"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4856"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNWispSplode.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        }
+      }
+    },
+    "I01T": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4693"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3386"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4761"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4857"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDisenchant.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        }
+      }
+    },
+    "I01U": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4694"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3660"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4762"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4858"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNLesserRejuvScroll.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        }
+      }
+    },
+    "I01V": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4695"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3472"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4763"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4859"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNEarthquake.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        }
+      }
+    },
+    "I01W": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4696"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3558"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4764"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4860"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNArcaniteArchitecture.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        }
+      }
+    },
+    "I01X": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4697"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3562"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4765"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4861"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNAcidBomb.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 125
+          }
+        }
+      }
+    },
+    "I01Y": {
+      "originalId": "ankh",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_749"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4766"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3635"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNArcaniteArmor.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\BattleStandard\\BattleStandard.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.60000002384186
+          }
+        }
+      }
+    },
+    "I01Z": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4698"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3805"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4767"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4599"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNPlasmaRifle.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "units\\human\\WarWagon\\WarWagon_V1.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I020": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3719"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3720"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3721"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3722"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNThoriumArmor.blp"
+          }
+        }
+      }
+    },
+    "I021": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3741"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3742"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3743"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3744"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNCripple.blp"
+          }
+        }
+      }
+    },
+    "I022": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4699"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3844"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4768"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3846"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNMoonKey.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I023": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4700"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3852"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4769"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3855"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBloodKey.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I024": {
+      "originalId": "hslv",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4701"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3915"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4770"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3917"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\InventoryItems\\ThunderLizardEgg\\ThunderLizardEgg.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.60000002384186
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSnazzyPotion.blp"
+          }
+        }
+      }
+    },
+    "I025": {
+      "originalId": "pinv",
+      "modifications": {
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3935"
+          }
+        },
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4702"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4771"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4299"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBanish.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I026": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3960"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1823"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2165"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2166"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNINV_Misc_Wrench_01.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\ScaledSpanne.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        }
+      }
+    },
+    "I027": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4703"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4224"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4772"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4227"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNMagicalSentry.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I028": {
+      "originalId": "will",
+      "modifications": {
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4704"
+          }
+        },
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4773"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4251"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNRingPurple.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I029": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4705"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4774"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4255"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNManaStone.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4256"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        }
+      }
+    },
+    "I02A": {
+      "originalId": "stel",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4380"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\Fill-Me-Up Treasure Chest.mdl"
+          }
+        },
+        "ubpx": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ubpy": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4381"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.69999998807907
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4382"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4383"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNImprovedBows.blp"
+          }
+        }
+      }
+    },
+    "I02X": {
+      "originalId": "bspd",
+      "modifications": {
+        "uhot": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2711"
+          }
+        },
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4591"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4592"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5192"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNHeartOfAszune.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "buildings\\other\\WyvernCage\\WyvernCage.mdl"
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4629"
+          }
+        }
+      }
+    },
+    "I02B": {
+      "originalId": "hlst",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4801"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4802"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4803"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSpy.blp"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4804"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\SaveItem.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.30000001192093
+          }
+        }
+      }
+    },
+    "I02C": {
+      "originalId": "will",
+      "modifications": {
+        "unam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5234"
+          }
+        },
+        "ides": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5235"
+          }
+        },
+        "utip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5236"
+          }
+        },
+        "utub": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5243"
+          }
+        },
+        "iico": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Tex_Octacomb.blp"
+          }
+        },
+        "ifil": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "units\\human\\WarWagon\\WarWagon_V1.mdl"
+          }
+        },
+        "isca": {
+          "type": "REAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.20000000298023
+          }
+        },
+        "iclr": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iclg": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0
+          }
+        },
+        "iclb": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 200
+          }
+        }
+      }
+    }
+  }
+}

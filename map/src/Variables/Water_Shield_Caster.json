@@ -1,1 +1,10 @@
-{"name":"Water_Shield_Caster","contentType":"VARIABLE","type":"unit","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Water_Shield_Caster",
+  "contentType": "VARIABLE",
+  "type": "unit",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

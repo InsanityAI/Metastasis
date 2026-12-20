@@ -1,1 +1,8 @@
-{"name":"Mutant fake antibody","contentType":"TRIGGER_SCRIPTED","description":"It doesnt work ffs!","isEnabled":true,"runOnMapInit":false,"script":""}
+{
+  "name": "Mutant fake antibody",
+  "contentType": "TRIGGER_SCRIPTED",
+  "description": "It doesnt work ffs!",
+  "isEnabled": true,
+  "runOnMapInit": false,
+  "script": ""
+}

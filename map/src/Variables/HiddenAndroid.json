@@ -1,1 +1,10 @@
-{"name":"HiddenAndroid","contentType":"VARIABLE","type":"player","isArray":false,"arrayLength":1,"isInitialized":true,"initialValue":"PlayerNV"}
+{
+  "name": "HiddenAndroid",
+  "contentType": "VARIABLE",
+  "type": "player",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": true,
+  "initialValue": "PlayerNV"
+}

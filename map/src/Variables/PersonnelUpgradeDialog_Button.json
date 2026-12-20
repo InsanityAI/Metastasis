@@ -1,1 +1,10 @@
-{"name":"PersonnelUpgradeDialog_Button","contentType":"VARIABLE","type":"button","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "PersonnelUpgradeDialog_Button",
+  "contentType": "VARIABLE",
+  "type": "button",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

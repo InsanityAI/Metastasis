@@ -1,1 +1,10 @@
-{"name":"SnoeglayBonus","contentType":"VARIABLE","type":"integer","isArray":true,"arrayLength":12,"isInitialized":false,"initialValue":""}
+{
+  "name": "SnoeglayBonus",
+  "contentType": "VARIABLE",
+  "type": "integer",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 12,
+  "isInitialized": false,
+  "initialValue": ""
+}

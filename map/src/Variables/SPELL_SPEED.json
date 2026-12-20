@@ -1,1 +1,10 @@
-{"name":"SPELL_SPEED","contentType":"VARIABLE","type":"real","isArray":true,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "SPELL_SPEED",
+  "contentType": "VARIABLE",
+  "type": "real",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

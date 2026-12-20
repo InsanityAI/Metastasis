@@ -1,1 +1,3518 @@
-{"original":{"YSlt":[{"id":"dmas","type":"unreal","level":0,"column":0,"value":6}],"JZif":[{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"danf","type":"int","level":0,"column":0,"value":1}],"YZef":[{"id":"dfxr","type":"unreal","level":0,"column":0,"value":-1},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10}],"LWw0":[{"id":"dmas","type":"unreal","level":0,"column":0,"value":100},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0},{"id":"dvg1","type":"int","level":1,"column":0,"value":200},{"id":"dvr1","type":"int","level":1,"column":0,"value":200}]},"custom":{"D000:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_044"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Fed_Flag.mdl"},{"id":"dmas","type":"unreal","level":0,"column":0,"value":6},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D001:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_045"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cityscape\\Props\\MagicRunes\\MagicRunes0.mdl"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.4},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.4},{"id":"danf","type":"int","level":0,"column":0,"value":1}],"D002:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_046"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\MapTable.mdl"},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D003:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_048"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\BlackCitadel\\Props\\RuneArt\\RuneArt1.mdl"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.4},{"id":"dmas","type":"unreal","level":0,"column":0,"value":6},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D004:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_057"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\chair.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D005:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_058"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Container_Red.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":3},{"id":"dmis","type":"unreal","level":0,"column":0,"value":3},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D006:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_062"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cityscape\\Props\\CrystalShield\\CrystalShield.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D007:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_063"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cinematic\\TownBurningFireEmitterBlue\\TownBurningFireEmitterBlue.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":2},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D008:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_064"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Dungeon\\Props\\BookshelfWall\\BookshelfWall.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":2},{"id":"dvr1","type":"int","level":1,"column":0,"value":0},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":0},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D009:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_067"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cityscape\\Structures\\Archway1\\Archway1.mdl"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dmas","type":"unreal","level":0,"column":0,"value":4},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00A:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_077"},{"id":"dfil","type":"string","level":0,"column":0,"value":"none.mdl"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.01},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dsmm","type":"int","level":0,"column":0,"value":1},{"id":"dumc","type":"int","level":0,"column":0,"value":1},{"id":"dmmr","type":"int","level":0,"column":0,"value":255},{"id":"dmmg","type":"int","level":0,"column":0,"value":255},{"id":"dmmb","type":"int","level":0,"column":0,"value":255},{"id":"dvis","type":"unreal","level":0,"column":0,"value":0},{"id":"dshd","type":"int","level":0,"column":0,"value":0},{"id":"dshf","type":"int","level":0,"column":0,"value":0},{"id":"dimc","type":"int","level":0,"column":0,"value":1}],"D00B:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_121"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\MarketStand(Variation3).mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D00C:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_122"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\metalshelfFull.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10}],"D00D:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_123"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\PcIngame.mdl"},{"id":"dmas","type":"unreal","level":0,"column":0,"value":6},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00E:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_149"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Human\\Brilliance\\Brilliance.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00F:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_150"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\Bolt\\BoltImpact.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00G:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_151"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\Disenchant\\DisenchantSpecialArt.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D00H:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_152"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cityscape\\Props\\City_Oblisk\\City_Oblisk.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":2},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00I:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_153"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\DarkSummoning\\DarkSummonMissile.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D00J:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_197"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cityscape\\Props\\CrystalLamp\\CrystalLamp.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00K:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_198"},{"id":"dfil","type":"string","level":0,"column":0,"value":"buildings\\human\\ArcaneVault\\ArcaneVault.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00L:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_199"},{"id":"dfil","type":"string","level":0,"column":0,"value":"buildings\\other\\ElvenGuardMagicTower\\ElvenGuardMagicTower.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00M:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_630"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Terrain\\DalaranMagicalPenWall\\DalaranMagicalPenWall.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D00N:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_257"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\TerranCommandCenter.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dvg1","type":"int","level":1,"column":0,"value":150},{"id":"dvr1","type":"int","level":1,"column":0,"value":100}],"D00O:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_258"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\tactic.mdl"},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00P:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_390"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\MEDKIT.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00Q:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_391"},{"id":"dfil","type":"string","level":0,"column":0,"value":"buildings\\other\\PowerGenerator\\PowerGenerator.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00R:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_392"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\Bolt\\BoltImpact.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":0}],"D00S:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_734"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\RepublicAssaultShip.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dvg1","type":"int","level":1,"column":0,"value":150},{"id":"dvr1","type":"int","level":1,"column":0,"value":100}],"D00T:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3885"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\tactic.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":3},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00U:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_757"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\LordaeronSummer\\Props\\Trough\\Trough0.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01}],"D00V:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_791"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Cityscape\\Props\\MagicRunes\\MagicRunes0.mdl"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.4},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.4},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00W:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_798"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\TempleTeleportSystem.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D00X:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_840"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Terrain\\DalaranMagicalPenWall\\DalaranMagicalPenWall.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00Z:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2506"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Gtree.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":3},{"id":"dmis","type":"unreal","level":0,"column":0,"value":2}],"D016:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_894"},{"id":"dfil","type":"string","level":0,"column":0,"value":"units\\nightelf\\Wisp\\Wisp.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":3},{"id":"dmis","type":"unreal","level":0,"column":0,"value":3},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"ddes","type":"unreal","level":0,"column":0,"value":2}],"D015:LRrk":[{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.6},{"id":"dusr","type":"int","level":0,"column":0,"value":1},{"id":"dtil","type":"string","level":0,"column":0,"value":"Y,X,J,F,L,W,V,Q,*"},{"id":"dcat","type":"string","level":0,"column":0,"value":"Z"},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmar","type":"unreal","level":0,"column":0,"value":25},{"id":"dmap","type":"unreal","level":0,"column":0,"value":25}],"D017:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1216"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\NightElf\\FaerieFire\\FaerieFireTarget.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":2},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dvar","type":"int","level":0,"column":0,"value":4},{"id":"dvg1","type":"int","level":2,"column":0,"value":0},{"id":"dvb1","type":"int","level":2,"column":0,"value":0},{"id":"dvr1","type":"int","level":3,"column":0,"value":75},{"id":"dvg1","type":"int","level":3,"column":0,"value":75},{"id":"dvg1","type":"int","level":4,"column":0,"value":175},{"id":"dvr1","type":"int","level":4,"column":0,"value":0},{"id":"dshd","type":"int","level":0,"column":0,"value":0}],"D018:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1696"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Console.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":"PathTextures\\4x4Default.tga"},{"id":"dmas","type":"unreal","level":0,"column":0,"value":6},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1}],"D019:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1697"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Laptop.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01A:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1698"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Phone.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01B:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1700"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KBusStop.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D00Y:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2134"},{"id":"dfil","type":"string","level":0,"column":0,"value":"none.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.01},{"id":"dptx","type":"string","level":0,"column":0,"value":"PathTextures\\16x16Simple.tga"}],"D010:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2945"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Medpad.mdl"},{"id":"dptx","type":"string","level":0,"column":0,"value":""}],"D011:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3321"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Laboratory_Acid.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dsel","type":"unreal","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D012:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3322"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Laboratory_Water.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dsel","type":"unreal","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D013:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3323"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KWindTurbine.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D014:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3324"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\CircularSaw.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01C:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3325"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\TableAlchemy.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01D:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4636"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KMetalBarrel0.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dsel","type":"unreal","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dvar","type":"int","level":0,"column":0,"value":3},{"id":"ddes","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.8}],"D01E:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3327"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KMetalBarrel1.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dsel","type":"unreal","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dvar","type":"int","level":0,"column":0,"value":3},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.8},{"id":"ddes","type":"unreal","level":0,"column":0,"value":0.8}],"D01F:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3328"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\KMetalBarrel2.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dsel","type":"unreal","level":0,"column":0,"value":1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dvar","type":"int","level":0,"column":0,"value":3},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.8},{"id":"ddes","type":"unreal","level":0,"column":0,"value":0.8}],"D01G:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3357"},{"id":"dfil","type":"string","level":0,"column":0,"value":"buildings\\human\\Blacksmith\\Blacksmith.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01H:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3358"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Units\\Creeps\\HeroTinkerFactory\\HeroTinkerFactory.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01I:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3359"},{"id":"dfil","type":"string","level":0,"column":0,"value":"buildings\\human\\Workshop\\Workshop.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5}],"D01J:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3549"},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\Steamcloud.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmas","type":"unreal","level":0,"column":0,"value":2}],"D01K:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3740"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvr1","type":"int","level":1,"column":0,"value":0}],"D01L:YOtf":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4047"},{"id":"dwlk","type":"int","level":0,"column":0,"value":1},{"id":"dsnd","type":"string","level":0,"column":0,"value":""},{"id":"dfil","type":"string","level":0,"column":0,"value":"war3mapImported\\StomachCloud.mdl"},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvr1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":0},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.5},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.5}],"D01N:YOtf":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_5238"},{"id":"dfil","type":"string","level":0,"column":0,"value":"flerpderp.mdl"}],"D01M:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4081"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\NightElf\\MoonWell\\MoonWellTarget.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.1},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5},{"id":"dvb1","type":"int","level":1,"column":0,"value":20},{"id":"dvg1","type":"int","level":1,"column":0,"value":90}],"D01O:LRrk":[{"id":"dmas","type":"unreal","level":0,"column":0,"value":10},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.6},{"id":"dusr","type":"int","level":0,"column":0,"value":1},{"id":"dtil","type":"string","level":0,"column":0,"value":"Y,X,J,F,L,W,V,Q,*"},{"id":"dcat","type":"string","level":0,"column":0,"value":"Z"},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmar","type":"unreal","level":0,"column":0,"value":25},{"id":"dmap","type":"unreal","level":0,"column":0,"value":25},{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4082"},{"id":"dvg1","type":"int","level":1,"column":0,"value":120},{"id":"dvg1","type":"int","level":2,"column":0,"value":120},{"id":"dvg1","type":"int","level":3,"column":0,"value":120},{"id":"dvg1","type":"int","level":4,"column":0,"value":120},{"id":"dvg1","type":"int","level":5,"column":0,"value":120},{"id":"dvg1","type":"int","level":6,"column":0,"value":120},{"id":"dvg1","type":"int","level":7,"column":0,"value":120},{"id":"dvg1","type":"int","level":8,"column":0,"value":120},{"id":"dvg1","type":"int","level":9,"column":0,"value":120},{"id":"dvg1","type":"int","level":10,"column":0,"value":120},{"id":"dvb1","type":"int","level":1,"column":0,"value":120},{"id":"dvb1","type":"int","level":2,"column":0,"value":120},{"id":"dvb1","type":"int","level":3,"column":0,"value":120},{"id":"dvb1","type":"int","level":4,"column":0,"value":120},{"id":"dvb1","type":"int","level":5,"column":0,"value":120},{"id":"dvb1","type":"int","level":6,"column":0,"value":120},{"id":"dvb1","type":"int","level":7,"column":0,"value":120},{"id":"dvb1","type":"int","level":8,"column":0,"value":120},{"id":"dvb1","type":"int","level":9,"column":0,"value":120},{"id":"dvb1","type":"int","level":10,"column":0,"value":120}],"D01P:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4083"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvr1","type":"int","level":1,"column":0,"value":0}],"D01Q:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4086"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\SpikeBarrier\\SpikeBarrier.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":""},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.5},{"id":"dmas","type":"unreal","level":0,"column":0,"value":1.5},{"id":"dvb1","type":"int","level":1,"column":0,"value":40},{"id":"dvg1","type":"int","level":1,"column":0,"value":40},{"id":"dmap","type":"unreal","level":0,"column":0,"value":90}],"D01R:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4295"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Units\\Creeps\\ForgottenOne\\ForgottenOneTent.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":"PathTextures\\4x4Default.tga"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.3},{"id":"dmas","type":"unreal","level":0,"column":0,"value":0.7},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":30}],"D01S:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4296"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Dungeon\\Terrain\\EggSack\\EggSack1.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":"PathTextures\\4x4Default.tga"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dmas","type":"unreal","level":0,"column":0,"value":1.2},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":30}],"D01T:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4297"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Dungeon\\Terrain\\EggSack\\EggSack0.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":"PathTextures\\4x4Default.tga"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":0.8},{"id":"dmas","type":"unreal","level":0,"column":0,"value":1.2},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":30}],"D01U:YOcp":[{"id":"dnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4298"},{"id":"dfil","type":"string","level":0,"column":0,"value":"Doodads\\Dungeon\\Terrain\\EggSack\\EggSack1.mdl"},{"id":"danf","type":"int","level":0,"column":0,"value":1},{"id":"dptx","type":"string","level":0,"column":0,"value":"PathTextures\\16x16Simple.tga"},{"id":"dmis","type":"unreal","level":0,"column":0,"value":3},{"id":"dmas","type":"unreal","level":0,"column":0,"value":5},{"id":"dvg1","type":"int","level":1,"column":0,"value":0},{"id":"dvb1","type":"int","level":1,"column":0,"value":30}]}}
+{
+  "original": {
+    "YSlt": {
+      "originalId": "YSlt",
+      "modifications": {
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 6
+          }
+        }
+      }
+    },
+    "JZif": {
+      "originalId": "JZif",
+      "modifications": {
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        }
+      }
+    },
+    "YZef": {
+      "originalId": "YZef",
+      "modifications": {
+        "dfxr": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": -1
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        }
+      }
+    },
+    "LWw0": {
+      "originalId": "LWw0",
+      "modifications": {
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 100
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 200
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 200
+          }
+        }
+      }
+    }
+  },
+  "custom": {
+    "D000": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_044"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Fed_Flag.mdl"
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 6
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D001": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_045"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cityscape\\Props\\MagicRunes\\MagicRunes0.mdl"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.40000000596046
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.40000000596046
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        }
+      }
+    },
+    "D002": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_046"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\MapTable.mdl"
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D003": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_048"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\BlackCitadel\\Props\\RuneArt\\RuneArt1.mdl"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.40000000596046
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 6
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D004": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_057"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\chair.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D005": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_058"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Container_Red.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D006": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_062"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cityscape\\Props\\CrystalShield\\CrystalShield.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D007": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_063"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cinematic\\TownBurningFireEmitterBlue\\TownBurningFireEmitterBlue.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D008": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_064"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Dungeon\\Props\\BookshelfWall\\BookshelfWall.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D009": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_067"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cityscape\\Structures\\Archway1\\Archway1.mdl"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 4
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00A": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_077"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "none.mdl"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dsmm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dumc": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmmr": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 255
+          }
+        },
+        "dmmg": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 255
+          }
+        },
+        "dmmb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 255
+          }
+        },
+        "dvis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "dshd": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "dshf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "dimc": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        }
+      }
+    },
+    "D00B": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_121"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\MarketStand(Variation3).mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D00C": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_122"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\metalshelfFull.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        }
+      }
+    },
+    "D00D": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_123"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\PcIngame.mdl"
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 6
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00E": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_149"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\Human\\Brilliance\\Brilliance.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00F": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_150"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Weapons\\Bolt\\BoltImpact.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00G": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_151"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\Orc\\Disenchant\\DisenchantSpecialArt.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D00H": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_152"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cityscape\\Props\\City_Oblisk\\City_Oblisk.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00I": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_153"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\Undead\\DarkSummoning\\DarkSummonMissile.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D00J": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_197"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cityscape\\Props\\CrystalLamp\\CrystalLamp.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00K": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_198"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "buildings\\human\\ArcaneVault\\ArcaneVault.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00L": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_199"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "buildings\\other\\ElvenGuardMagicTower\\ElvenGuardMagicTower.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00M": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_630"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Terrain\\DalaranMagicalPenWall\\DalaranMagicalPenWall.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D00N": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_257"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\TerranCommandCenter.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 150
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 100
+          }
+        }
+      }
+    },
+    "D00O": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_258"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\tactic.mdl"
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00P": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_390"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\MEDKIT.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00Q": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_391"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "buildings\\other\\PowerGenerator\\PowerGenerator.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00R": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_392"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Weapons\\Bolt\\BoltImpact.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        }
+      }
+    },
+    "D00S": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_734"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\RepublicAssaultShip.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 150
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 100
+          }
+        }
+      }
+    },
+    "D00T": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3885"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\tactic.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00U": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_757"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\LordaeronSummer\\Props\\Trough\\Trough0.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        }
+      }
+    },
+    "D00V": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_791"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Cityscape\\Props\\MagicRunes\\MagicRunes0.mdl"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.40000000596046
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.40000000596046
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00W": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_798"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\TempleTeleportSystem.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D00X": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_840"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Terrain\\DalaranMagicalPenWall\\DalaranMagicalPenWall.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00Z": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_2506"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Gtree.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        }
+      }
+    },
+    "D016": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_894"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "units\\nightelf\\Wisp\\Wisp.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "ddes": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        }
+      }
+    },
+    "D015": {
+      "originalId": "LRrk",
+      "modifications": {
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.60000002384186
+          }
+        },
+        "dusr": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dtil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Y,X,J,F,L,W,V,Q,*"
+          }
+        },
+        "dcat": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Z"
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmar": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 25
+          }
+        },
+        "dmap": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 25
+          }
+        }
+      }
+    },
+    "D017": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1216"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\NightElf\\FaerieFire\\FaerieFireTarget.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dvar": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 4
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "2": 0,
+            "3": 75,
+            "4": 175
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "2": 0
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "3": 75,
+            "4": 0
+          }
+        },
+        "dshd": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        }
+      }
+    },
+    "D018": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1696"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Console.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "PathTextures\\4x4Default.tga"
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 6
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        }
+      }
+    },
+    "D019": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1697"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Laptop.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01A": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1698"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Phone.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01B": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1700"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\KBusStop.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D00Y": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_2134"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "none.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.00999999977648
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "PathTextures\\16x16Simple.tga"
+          }
+        }
+      }
+    },
+    "D010": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_2945"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Medpad.mdl"
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "D011": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3321"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Laboratory_Acid.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dsel": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D012": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3322"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Laboratory_Water.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dsel": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D013": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3323"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\KWindTurbine.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D014": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3324"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\CircularSaw.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01C": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3325"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\TableAlchemy.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01D": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4636"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\KMetalBarrel0.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dsel": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dvar": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "ddes": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        }
+      }
+    },
+    "D01E": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3327"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\KMetalBarrel1.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dsel": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dvar": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "ddes": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        }
+      }
+    },
+    "D01F": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3328"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\KMetalBarrel2.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dsel": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dvar": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "ddes": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        }
+      }
+    },
+    "D01G": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3357"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "buildings\\human\\Blacksmith\\Blacksmith.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01H": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3358"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Units\\Creeps\\HeroTinkerFactory\\HeroTinkerFactory.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01I": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3359"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "buildings\\human\\Workshop\\Workshop.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        }
+      }
+    },
+    "D01J": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3549"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\Steamcloud.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        }
+      }
+    },
+    "D01K": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3740"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        }
+      }
+    },
+    "D01L": {
+      "originalId": "YOtf",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4047"
+          }
+        },
+        "dwlk": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dsnd": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "war3mapImported\\StomachCloud.mdl"
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.5
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.5
+          }
+        }
+      }
+    },
+    "D01N": {
+      "originalId": "YOtf",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_5238"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "flerpderp.mdl"
+          }
+        }
+      }
+    },
+    "D01M": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4081"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\NightElf\\MoonWell\\MoonWellTarget.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.10000000149012
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 20
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 90
+          }
+        }
+      }
+    },
+    "D01O": {
+      "originalId": "LRrk",
+      "modifications": {
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.60000002384186
+          }
+        },
+        "dusr": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dtil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Y,X,J,F,L,W,V,Q,*"
+          }
+        },
+        "dcat": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Z"
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmar": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 25
+          }
+        },
+        "dmap": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 25
+          }
+        },
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4082"
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 120,
+            "2": 120,
+            "3": 120,
+            "4": 120,
+            "5": 120,
+            "6": 120,
+            "7": 120,
+            "8": 120,
+            "9": 120,
+            "10": 120
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 120,
+            "2": 120,
+            "3": 120,
+            "4": 120,
+            "5": 120,
+            "6": 120,
+            "7": 120,
+            "8": 120,
+            "9": 120,
+            "10": 120
+          }
+        }
+      }
+    },
+    "D01P": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4083"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\Other\\Drain\\ManaDrainCaster.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvr1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        }
+      }
+    },
+    "D01Q": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4086"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Abilities\\Spells\\Orc\\SpikeBarrier\\SpikeBarrier.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.5
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1.5
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 40
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 40
+          }
+        },
+        "dmap": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 90
+          }
+        }
+      }
+    },
+    "D01R": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4295"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Units\\Creeps\\ForgottenOne\\ForgottenOneTent.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "PathTextures\\4x4Default.tga"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.30000001192093
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.69999998807907
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 30
+          }
+        }
+      }
+    },
+    "D01S": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4296"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Dungeon\\Terrain\\EggSack\\EggSack1.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "PathTextures\\4x4Default.tga"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1.20000004768372
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 30
+          }
+        }
+      }
+    },
+    "D01T": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4297"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Dungeon\\Terrain\\EggSack\\EggSack0.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "PathTextures\\4x4Default.tga"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.80000001192093
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 1.20000004768372
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 30
+          }
+        }
+      }
+    },
+    "D01U": {
+      "originalId": "YOcp",
+      "modifications": {
+        "dnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_4298"
+          }
+        },
+        "dfil": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "Doodads\\Dungeon\\Terrain\\EggSack\\EggSack1.mdl"
+          }
+        },
+        "danf": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "dptx": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "PathTextures\\16x16Simple.tga"
+          }
+        },
+        "dmis": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 3
+          }
+        },
+        "dmas": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 5
+          }
+        },
+        "dvg1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 0
+          }
+        },
+        "dvb1": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "1": 30
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,1 +1,10 @@
-{"name":"HiddenAndroidTempPoint","contentType":"VARIABLE","type":"location","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "HiddenAndroidTempPoint",
+  "contentType": "VARIABLE",
+  "type": "location",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

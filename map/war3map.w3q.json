@@ -1,1 +1,590 @@
-{"original":{},"custom":{"R000:Rhri":[{"id":"gmo1","type":"unreal","level":0,"column":0,"value":125},{"id":"gba1","type":"unreal","level":0,"column":0,"value":125},{"id":"greq","type":"string","level":1,"column":0,"value":""}],"R001:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1404"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":30},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":30},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R002:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1406"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":100},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":100},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R003:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1408"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":0.15},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":0.15},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R004:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1410"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":50},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":50},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R005:Rhri":[{"id":"gmo1","type":"unreal","level":0,"column":0,"value":125},{"id":"gba1","type":"unreal","level":0,"column":0,"value":125},{"id":"greq","type":"string","level":1,"column":0,"value":""}],"R006:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1537"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":2},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":2},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R007:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_3164"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":15},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":15},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R008:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1541"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":250},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":250},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R009:Rhme":[{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_1877"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":0.15},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":0.15},{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R00A:Rhar":[{"id":"gglb","type":"int","level":0,"column":0,"value":0},{"id":"gglm","type":"int","level":0,"column":0,"value":0},{"id":"glmb","type":"int","level":0,"column":0,"value":0},{"id":"glmm","type":"int","level":0,"column":0,"value":0},{"id":"glvl","type":"int","level":0,"column":0,"value":99},{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_3204"},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":30},{"id":"gba1","type":"unreal","level":0,"column":0,"value":30},{"id":"greq","type":"string","level":2,"column":0,"value":""},{"id":"greq","type":"string","level":3,"column":0,"value":""},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R00B:Rhme":[{"id":"glvl","type":"int","level":0,"column":0,"value":1},{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_3163"},{"id":"gba1","type":"unreal","level":0,"column":0,"value":43},{"id":"gglb","type":"int","level":0,"column":0,"value":0},{"id":"gglm","type":"int","level":0,"column":0,"value":0},{"id":"glmb","type":"int","level":0,"column":0,"value":0},{"id":"glmm","type":"int","level":0,"column":0,"value":0},{"id":"gcls","type":"string","level":0,"column":0,"value":""}],"R00C:Rhar":[{"id":"gglb","type":"int","level":0,"column":0,"value":0},{"id":"gglm","type":"int","level":0,"column":0,"value":0},{"id":"glmb","type":"int","level":0,"column":0,"value":0},{"id":"glmm","type":"int","level":0,"column":0,"value":0},{"id":"glvl","type":"int","level":0,"column":0,"value":99},{"id":"gef1","type":"string","level":0,"column":0,"value":"TRIGSTR_3921"},{"id":"gmo1","type":"unreal","level":0,"column":0,"value":10},{"id":"gba1","type":"unreal","level":0,"column":0,"value":10},{"id":"greq","type":"string","level":2,"column":0,"value":""},{"id":"greq","type":"string","level":3,"column":0,"value":""},{"id":"gcls","type":"string","level":0,"column":0,"value":""}]}}
+{
+  "original": {},
+  "custom": {
+    "R000": {
+      "originalId": "Rhri",
+      "modifications": {
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 125
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 125
+          }
+        },
+        "greq": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": ""
+          }
+        }
+      }
+    },
+    "R001": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1404"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 30
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 30
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R002": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1406"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 100
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 100
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R003": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1408"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.15000000596046
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.15000000596046
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R004": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1410"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 50
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 50
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R005": {
+      "originalId": "Rhri",
+      "modifications": {
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 125
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 125
+          }
+        },
+        "greq": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": ""
+          }
+        }
+      }
+    },
+    "R006": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1537"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 2
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R007": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3164"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 15
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 15
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R008": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1541"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 250
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 250
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R009": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_1877"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.15000000596046
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 0.15000000596046
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R00A": {
+      "originalId": "Rhar",
+      "modifications": {
+        "gglb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "gglm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glmb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glmm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 99
+          }
+        },
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3204"
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 30
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 30
+          }
+        },
+        "greq": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "2": "",
+            "3": ""
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R00B": {
+      "originalId": "Rhme",
+      "modifications": {
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 1
+          }
+        },
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3163"
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 43
+          }
+        },
+        "gglb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "gglm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glmb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glmm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    },
+    "R00C": {
+      "originalId": "Rhar",
+      "modifications": {
+        "gglb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "gglm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glmb": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glmm": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 0
+          }
+        },
+        "glvl": {
+          "type": "INTEGER",
+          "dataPointer": 0,
+          "values": {
+            "0": 99
+          }
+        },
+        "gef1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": "TRIGSTR_3921"
+          }
+        },
+        "gmo1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "gba1": {
+          "type": "UNREAL",
+          "dataPointer": 0,
+          "values": {
+            "0": 10
+          }
+        },
+        "greq": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "2": "",
+            "3": ""
+          }
+        },
+        "gcls": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "0": ""
+          }
+        }
+      }
+    }
+  }
+}

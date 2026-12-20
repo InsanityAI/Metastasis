@@ -1,1 +1,10 @@
-{"name":"PlayerDebugMultiplayerToggled","contentType":"VARIABLE","type":"boolean","isArray":true,"arrayLength":12,"isInitialized":false,"initialValue":""}
+{
+  "name": "PlayerDebugMultiplayerToggled",
+  "contentType": "VARIABLE",
+  "type": "boolean",
+  "userDefined": true,
+  "isArray": true,
+  "arrayLength": 12,
+  "isInitialized": false,
+  "initialValue": ""
+}

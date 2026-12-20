@@ -1,1 +1,2754 @@
-{"original":{"Bphx":[{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2528"}],"Bspe":[{"id":"ftac","type":"int","level":0,"column":0,"value":2}],"Bdet":[{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_3940"}],"BNic":[{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4344"}],"Bspl":[{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4639"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNStasisTrap.blp"}]},"custom":{"B002:BHab":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_332"},{"id":"ftat","type":"string","level":0,"column":0,"value":""},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_338"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_340"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNMoonStone.blp"}],"B003:Bssd":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_357"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_358"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_359"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\FrostArmor\\FrostArmorDamage.mdl"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNFreezingBreath.blp"}],"B004:BHtc":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_366"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_367"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_368"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNGlacier.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\FreezingBreath\\FreezingBreathTargetArt.mdl"},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"}],"B005:Bfzy":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4480"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBootsOfSpeed.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4481"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4482"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl,Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl"},{"id":"fta0","type":"string","level":0,"column":0,"value":"foot,left"},{"id":"fta1","type":"string","level":0,"column":0,"value":"foot,right"}],"B006:Bcrs":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_458"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4069"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_459"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDivineIntervention.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl"},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"}],"B007:BUau":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_513"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNShadeTrueSight.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_3645"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_514"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl"}],"B008:BHab":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1872"},{"id":"ftat","type":"string","level":0,"column":0,"value":""},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1873"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_593"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNMinorRejuvPotion.blp"}],"B009:BNpa":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_688"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_689"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_690"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNQuillSpray.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl"}],"B00A:Bbsk":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_914"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_915"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_916"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl"},{"id":"ftac","type":"int","level":0,"column":0,"value":5},{"id":"fta0","type":"string","level":0,"column":0,"value":"hand,left"},{"id":"fta1","type":"string","level":0,"column":0,"value":"hand,right"},{"id":"fta2","type":"string","level":0,"column":0,"value":"chest"},{"id":"fta3","type":"string","level":0,"column":0,"value":"foot,left"},{"id":"fta4","type":"string","level":0,"column":0,"value":"foot,right"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBearBlink.blp"}],"B00B:Bfae":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_937"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_938"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_939"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNHealingWard.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\NightElf\\BattleRoar\\RoarTarget.mdl"},{"id":"fta0","type":"string","level":0,"column":0,"value":"overhead"}],"X000:XHbz":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_987"},{"id":"feat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\Doom\\DoomTarget.mdl"},{"id":"fefs","type":"string","level":0,"column":0,"value":"CloudOfFogLoop"},{"id":"fefl","type":"string","level":0,"column":0,"value":"NightElfFireLarge"}],"B00C:BHds":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1122"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1123"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1124"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDoom.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl"}],"B00D:BNpi":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1214"},{"id":"fsat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl"},{"id":"fspt","type":"string","level":0,"column":0,"value":"origin"}],"X001:XEtq":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1287"},{"id":"feat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Human\\slow\\slowtarget.mdl"}],"B00E:BOvd":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1499"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1500"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1501"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDefend.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\Voodoo\\VoodooAuraTarget.mdl"}],"B00F:BOvc":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1502"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_1503"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\Voodoo\\VoodooAura.mdl"}],"B00G:BEar":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1533"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1534"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1535"},{"id":"ftat","type":"string","level":0,"column":0,"value":""},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNVorpalBlades.blp"}],"B00H:BNpa":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1585"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1586"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNParasiteOn.blp"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_1649"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl"}],"B00I:Bslo":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1801"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1802"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1803"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNMagicImmunity.blp"}],"B00J:BNab":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1816"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1817"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1818"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNPotionOfClarity.blp"}],"B00K:BHbd":[{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1913"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1914"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNCleavingAttack.blp"}],"B00L:Bfzy":[{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1915"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1916"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBreathOfFrost.blp"}],"B000:Bmlt":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_1931"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_1932"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_1933"}],"B001:BNms":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2019"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2020"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2021"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBlueEnergy.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\Darksummoning\\DarkSummonTarget.mdl"}],"X002:XHbz":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2031"},{"id":"feat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\CarrionSwarm\\CarrionSwarmDamage.mdl"},{"id":"fefs","type":"string","level":0,"column":0,"value":"WindWalk"},{"id":"fefl","type":"string","level":0,"column":0,"value":"MetalMediumBashEthereal"}],"B00M:BHbd":[{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2032"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2033"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNDestroyer.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\GyroCopter\\GyroCopterImpact.mdl"}],"B00N:BNbr":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2123"},{"id":"fart","type":"string","level":0,"column":0,"value":"TerrainArt\\Village\\Village_CobblePath.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2124"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2125"},{"id":"ftat","type":"string","level":0,"column":0,"value":""},{"id":"fta0","type":"string","level":0,"column":0,"value":""}],"B00O:BHds":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2131"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2132"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2133"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNRepairOn.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":""}],"B00P:Bssd":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4851"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4852"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2208"}],"B00Q:BNsg":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2307"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2308"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2309"},{"id":"feat","type":"string","level":0,"column":0,"value":""},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNFrostWyrm.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Human\\DispelMagic\\DispelMagicTarget.mdl"},{"id":"ftac","type":"int","level":0,"column":0,"value":1},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"}],"B00R:Bfzy":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2429"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\RedDragonBreath\\RedDragonMissile.mdl,Abilities\\Weapons\\RedDragonBreath\\RedDragonMissile.mdl,Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl"},{"id":"ftac","type":"int","level":0,"column":0,"value":3},{"id":"fta2","type":"string","level":0,"column":0,"value":"origin"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2430"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2431"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNFlameSphere.BLP"}],"B00S:Bslo":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2435"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2436"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2437"},{"id":"ftat","type":"string","level":0,"column":0,"value":"war3mapImported\\MistAura.mdx,Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNFlameSphere.BLP"},{"id":"ftac","type":"int","level":0,"column":0,"value":2},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"},{"id":"fta1","type":"string","level":0,"column":0,"value":"origin"}],"B00T:Blsh":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2443"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2444"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2445"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNStaticShock.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\LightningShield\\LightningShieldTarget.mdl"}],"X003:Xclf":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2451"},{"id":"feat","type":"string","level":0,"column":0,"value":"war3mapImported\\GreySmoke.mdx"}],"B00U:BUau":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2589"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNTrueShot.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2590"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2591"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl"}],"B00V:BNms":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2608"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2609"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2610"},{"id":"ftac","type":"int","level":0,"column":0,"value":1},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"},{"id":"ftat","type":"string","level":0,"column":0,"value":"war3mapImported\\PlanetaryShield.mdx"}],"B00W:BOwk":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2667"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNEclipseGS.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2668"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2669"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\TrollBerserk\\TrollBeserkerTarget.mdl"},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"},{"id":"ftac","type":"int","level":0,"column":0,"value":1}],"B00X:BNms":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2732"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2736"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2738"}],"B00Y:BNvc":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2808"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNWandOfShadowSight.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2809"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2810"}],"B00Z:BNva":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2811"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_2812"}],"X004:XNvc":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2813"},{"id":"fmat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\CryptFiendMissile\\CryptFiendMissile.mdl"},{"id":"fsat","type":"string","level":0,"column":0,"value":"Objects\\Spawnmodels\\Undead\\ImpaleTargetDust\\ImpaleTargetDust.mdl"},{"id":"fmac","type":"unreal","level":0,"column":0,"value":0.95},{"id":"fefl","type":"string","level":0,"column":0,"value":"LichKingDream"}],"B010:Bbsk":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_2941"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNWispSplode.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":""},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_2942"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_2943"}],"B011:AEsd":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3146"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\Purge\\PurgeBuffTarget.mdl"}],"X005:XEsf":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3147"},{"id":"feat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\Bolt\\BoltImpact.mdl"}],"B012:Boar":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3171"},{"id":"fefl","type":"string","level":0,"column":0,"value":"WispHarvestLoop"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_3172"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBrilliance.blp"}],"B013:Bslo":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3212"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNTornado.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\StasisTrap\\StasisTotemTarget.mdl"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4549"}],"B014:BHab":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3299"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_3300"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_3301"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNOrbOfFrost.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":""}],"B015:BNef":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3482"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_3483"}],"B016:Bslo":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3674"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_3675"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_3676"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\FrostDamage\\FrostDamage.mdl"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBlizzard.blp"},{"id":"ftac","type":"int","level":0,"column":0,"value":2},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"},{"id":"fta1","type":"string","level":0,"column":0,"value":"origin"}],"B017:Bdcm":[{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\AntiMagicShell\\AntiMagicShell.mdl"},{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3749"}],"B018:Bdcm":[{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Undead\\AntiMagicShell\\AntiMagicShell.mdl"},{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3750"}],"B019:BOsf":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3975"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNZombie.blp"}],"B01A:Bbsk":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_3995"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_3996"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_3997"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Objects\\Spawnmodels\\Other\\HumanBloodCinematicEffect\\HumanBloodCinematicEffect.mdl"},{"id":"ftac","type":"int","level":0,"column":0,"value":5},{"id":"fta0","type":"string","level":0,"column":0,"value":"hand,left"},{"id":"fta1","type":"string","level":0,"column":0,"value":"hand,right"},{"id":"fta2","type":"string","level":0,"column":0,"value":"chest"},{"id":"fta3","type":"string","level":0,"column":0,"value":"foot,left"},{"id":"fta4","type":"string","level":0,"column":0,"value":"foot,right"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNCannibalize.blp"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_3998"}],"B01B:Binv":[{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_4000"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4001"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBanish.blp"}],"B01C:BNab":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4071"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4072"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4073"},{"id":"ftat","type":"string","level":0,"column":0,"value":""},{"id":"fta0","type":"string","level":0,"column":0,"value":""}],"B01D:Broa":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4075"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4077"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4078"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Items\\AIda\\AIdaTarget.mdl"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNLocustSwarm.blp"}],"B01E:Bspe":[{"id":"ftac","type":"int","level":0,"column":0,"value":2},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Items\\AIsp\\SpeedTarget.mdl"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_4094"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_5166"}],"B01F:BNpa":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4120"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4121"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4122"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNQuillSprayOff.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\SoulBurn\\SoulBurnbuff.mdl"}],"B01G:BNpa":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4123"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4124"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNOrbofSlowness.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\SoulBurn\\SoulBurnbuff.mdl"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_4125"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4126"}],"B01H:Bbsk":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4201"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4202"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4203"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl"},{"id":"ftac","type":"int","level":0,"column":0,"value":5},{"id":"fta0","type":"string","level":0,"column":0,"value":"hand,left"},{"id":"fta1","type":"string","level":0,"column":0,"value":"hand,right"},{"id":"fta2","type":"string","level":0,"column":0,"value":"chest"},{"id":"fta3","type":"string","level":0,"column":0,"value":"foot,left"},{"id":"fta4","type":"string","level":0,"column":0,"value":"foot,right"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNBearBlink.blp"}],"B01I:BNsg":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4259"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4260"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4261"}],"B01J:BUau":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4269"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4270"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4271"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNCorrosiveBreath.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Human\\Thunderclap\\ThunderclapTarget.mdl"}],"B01K:BUau":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4322"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\PassiveButtons\\PASBTNCorrosiveBreath.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4323"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4324"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl"}],"B01L:BHds":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4483"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4484"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4485"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNEvasion.blp"},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl"}],"B01M:Bspl":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4477"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNStasisTrap.blp"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4487"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4479"}],"B01O:BNms":[{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4490"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4491"}],"B01N:BNba":[{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNStrongDrink.blp"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4501"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4494"}],"B01P:BEim":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4720"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4721"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4722"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSpellBreakerMagicUnDefend.blp"}],"B01Q:Bvul":[{"id":"fnam","type":"string","level":0,"column":0,"value":"TRIGSTR_4723"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_4724"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_4725"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNSpellBreakerMagicDefend.blp"}],"B01R:Bspe":[{"id":"ftac","type":"int","level":0,"column":0,"value":3},{"id":"ftat","type":"string","level":0,"column":0,"value":"Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl"},{"id":"fnsf","type":"string","level":0,"column":0,"value":"TRIGSTR_5169"},{"id":"fube","type":"string","level":0,"column":0,"value":"TRIGSTR_5170"},{"id":"ftip","type":"string","level":0,"column":0,"value":"TRIGSTR_5171"},{"id":"fart","type":"string","level":0,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNGlove.blp"},{"id":"fta0","type":"string","level":0,"column":0,"value":"origin"},{"id":"fta1","type":"string","level":0,"column":0,"value":"foot,left"},{"id":"fta2","type":"string","level":0,"column":0,"value":"foot,right"}]}}
+{
+  "original": {
+    "Bphx": {
+      "originalId": "Bphx",
+      "modifications": {
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2528"
+          }
+        }
+      }
+    },
+    "Bspe": {
+      "originalId": "Bspe",
+      "modifications": {
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        }
+      }
+    },
+    "Bdet": {
+      "originalId": "Bdet",
+      "modifications": {
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3940"
+          }
+        }
+      }
+    },
+    "BNic": {
+      "originalId": "BNic",
+      "modifications": {
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4344"
+          }
+        }
+      }
+    },
+    "Bspl": {
+      "originalId": "Bspl",
+      "modifications": {
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4639"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNStasisTrap.blp"
+          }
+        }
+      }
+    }
+  },
+  "custom": {
+    "B002": {
+      "originalId": "BHab",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_332"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_338"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_340"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNMoonStone.blp"
+          }
+        }
+      }
+    },
+    "B003": {
+      "originalId": "Bssd",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_357"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_358"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_359"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\FrostArmor\\FrostArmorDamage.mdl"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNFreezingBreath.blp"
+          }
+        }
+      }
+    },
+    "B004": {
+      "originalId": "BHtc",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_366"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_367"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_368"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNGlacier.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\FreezingBreath\\FreezingBreathTargetArt.mdl"
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        }
+      }
+    },
+    "B005": {
+      "originalId": "Bfzy",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4480"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBootsOfSpeed.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4481"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4482"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl,Abilities\\Weapons\\ChimaeraAcidMissile\\ChimaeraAcidMissile.mdl"
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,left"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,right"
+          }
+        }
+      }
+    },
+    "B006": {
+      "originalId": "Bcrs",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_458"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4069"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_459"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDivineIntervention.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Human\\Banish\\BanishTarget.mdl"
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        }
+      }
+    },
+    "B007": {
+      "originalId": "BUau",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_513"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNShadeTrueSight.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3645"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_514"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl"
+          }
+        }
+      }
+    },
+    "B008": {
+      "originalId": "BHab",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1872"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1873"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_593"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNMinorRejuvPotion.blp"
+          }
+        }
+      }
+    },
+    "B009": {
+      "originalId": "BNpa",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_688"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_689"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_690"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNQuillSpray.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl"
+          }
+        }
+      }
+    },
+    "B00A": {
+      "originalId": "Bbsk",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_914"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_915"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_916"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 5
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "hand,left"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "hand,right"
+          }
+        },
+        "fta2": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "chest"
+          }
+        },
+        "fta3": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,left"
+          }
+        },
+        "fta4": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,right"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBearBlink.blp"
+          }
+        }
+      }
+    },
+    "B00B": {
+      "originalId": "Bfae",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_937"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_938"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_939"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNHealingWard.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\NightElf\\BattleRoar\\RoarTarget.mdl"
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "overhead"
+          }
+        }
+      }
+    },
+    "X000": {
+      "originalId": "XHbz",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_987"
+          }
+        },
+        "feat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\Doom\\DoomTarget.mdl"
+          }
+        },
+        "fefs": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "CloudOfFogLoop"
+          }
+        },
+        "fefl": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "NightElfFireLarge"
+          }
+        }
+      }
+    },
+    "B00C": {
+      "originalId": "BHds",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1122"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1123"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1124"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDoom.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl"
+          }
+        }
+      }
+    },
+    "B00D": {
+      "originalId": "BNpi",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1214"
+          }
+        },
+        "fsat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl"
+          }
+        },
+        "fspt": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        }
+      }
+    },
+    "X001": {
+      "originalId": "XEtq",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1287"
+          }
+        },
+        "feat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Human\\slow\\slowtarget.mdl"
+          }
+        }
+      }
+    },
+    "B00E": {
+      "originalId": "BOvd",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1499"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1500"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1501"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDefend.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\Voodoo\\VoodooAuraTarget.mdl"
+          }
+        }
+      }
+    },
+    "B00F": {
+      "originalId": "BOvc",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1502"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1503"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\Voodoo\\VoodooAura.mdl"
+          }
+        }
+      }
+    },
+    "B00G": {
+      "originalId": "BEar",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1533"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1534"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1535"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNVorpalBlades.blp"
+          }
+        }
+      }
+    },
+    "B00H": {
+      "originalId": "BNpa",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1585"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1586"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNParasiteOn.blp"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1649"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\AcidBomb\\BottleImpact.mdl"
+          }
+        }
+      }
+    },
+    "B00I": {
+      "originalId": "Bslo",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1801"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1802"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1803"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNMagicImmunity.blp"
+          }
+        }
+      }
+    },
+    "B00J": {
+      "originalId": "BNab",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1816"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1817"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1818"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNPotionOfClarity.blp"
+          }
+        }
+      }
+    },
+    "B00K": {
+      "originalId": "BHbd",
+      "modifications": {
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1913"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1914"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNCleavingAttack.blp"
+          }
+        }
+      }
+    },
+    "B00L": {
+      "originalId": "Bfzy",
+      "modifications": {
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1915"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1916"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBreathOfFrost.blp"
+          }
+        }
+      }
+    },
+    "B000": {
+      "originalId": "Bmlt",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1931"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1932"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_1933"
+          }
+        }
+      }
+    },
+    "B001": {
+      "originalId": "BNms",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2019"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2020"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2021"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBlueEnergy.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\Darksummoning\\DarkSummonTarget.mdl"
+          }
+        }
+      }
+    },
+    "X002": {
+      "originalId": "XHbz",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2031"
+          }
+        },
+        "feat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\CarrionSwarm\\CarrionSwarmDamage.mdl"
+          }
+        },
+        "fefs": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "WindWalk"
+          }
+        },
+        "fefl": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "MetalMediumBashEthereal"
+          }
+        }
+      }
+    },
+    "B00M": {
+      "originalId": "BHbd",
+      "modifications": {
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2032"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2033"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNDestroyer.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\GyroCopter\\GyroCopterImpact.mdl"
+          }
+        }
+      }
+    },
+    "B00N": {
+      "originalId": "BNbr",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2123"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TerrainArt\\Village\\Village_CobblePath.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2124"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2125"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B00O": {
+      "originalId": "BHds",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2131"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2132"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2133"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNRepairOn.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B00P": {
+      "originalId": "Bssd",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4851"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4852"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2208"
+          }
+        }
+      }
+    },
+    "B00Q": {
+      "originalId": "BNsg",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2307"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2308"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2309"
+          }
+        },
+        "feat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNFrostWyrm.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Human\\DispelMagic\\DispelMagicTarget.mdl"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        }
+      }
+    },
+    "B00R": {
+      "originalId": "Bfzy",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2429"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\RedDragonBreath\\RedDragonMissile.mdl,Abilities\\Weapons\\RedDragonBreath\\RedDragonMissile.mdl,Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "fta2": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2430"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2431"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNFlameSphere.BLP"
+          }
+        }
+      }
+    },
+    "B00S": {
+      "originalId": "Bslo",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2435"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2436"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2437"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\MistAura.mdx,Abilities\\Spells\\Undead\\Cripple\\CrippleTarget.mdl"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNFlameSphere.BLP"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        }
+      }
+    },
+    "B00T": {
+      "originalId": "Blsh",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2443"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2444"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2445"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNStaticShock.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\LightningShield\\LightningShieldTarget.mdl"
+          }
+        }
+      }
+    },
+    "X003": {
+      "originalId": "Xclf",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2451"
+          }
+        },
+        "feat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\GreySmoke.mdx"
+          }
+        }
+      }
+    },
+    "B00U": {
+      "originalId": "BUau",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2589"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNTrueShot.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2590"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2591"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\DeathandDecay\\DeathandDecayDamage.mdl"
+          }
+        }
+      }
+    },
+    "B00V": {
+      "originalId": "BNms",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2608"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2609"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2610"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "war3mapImported\\PlanetaryShield.mdx"
+          }
+        }
+      }
+    },
+    "B00W": {
+      "originalId": "BOwk",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2667"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNEclipseGS.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2668"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2669"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\TrollBerserk\\TrollBeserkerTarget.mdl"
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 1
+          }
+        }
+      }
+    },
+    "B00X": {
+      "originalId": "BNms",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2732"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2736"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2738"
+          }
+        }
+      }
+    },
+    "B00Y": {
+      "originalId": "BNvc",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2808"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNWandOfShadowSight.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2809"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2810"
+          }
+        }
+      }
+    },
+    "B00Z": {
+      "originalId": "BNva",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2811"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2812"
+          }
+        }
+      }
+    },
+    "X004": {
+      "originalId": "XNvc",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2813"
+          }
+        },
+        "fmat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\CryptFiendMissile\\CryptFiendMissile.mdl"
+          }
+        },
+        "fsat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\Spawnmodels\\Undead\\ImpaleTargetDust\\ImpaleTargetDust.mdl"
+          }
+        },
+        "fmac": {
+          "type": "UNREAL",
+          "dataPointer": -1,
+          "values": {
+            "-1": 0.94999998807907
+          }
+        },
+        "fefl": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "LichKingDream"
+          }
+        }
+      }
+    },
+    "B010": {
+      "originalId": "Bbsk",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2941"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNWispSplode.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2942"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_2943"
+          }
+        }
+      }
+    },
+    "B011": {
+      "originalId": "AEsd",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3146"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\Purge\\PurgeBuffTarget.mdl"
+          }
+        }
+      }
+    },
+    "X005": {
+      "originalId": "XEsf",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3147"
+          }
+        },
+        "feat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\Bolt\\BoltImpact.mdl"
+          }
+        }
+      }
+    },
+    "B012": {
+      "originalId": "Boar",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3171"
+          }
+        },
+        "fefl": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "WispHarvestLoop"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3172"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBrilliance.blp"
+          }
+        }
+      }
+    },
+    "B013": {
+      "originalId": "Bslo",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3212"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNTornado.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\StasisTrap\\StasisTotemTarget.mdl"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4549"
+          }
+        }
+      }
+    },
+    "B014": {
+      "originalId": "BHab",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3299"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3300"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3301"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNOrbOfFrost.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B015": {
+      "originalId": "BNef",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3482"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3483"
+          }
+        }
+      }
+    },
+    "B016": {
+      "originalId": "Bslo",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3674"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3675"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3676"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\FrostDamage\\FrostDamage.mdl"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBlizzard.blp"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        }
+      }
+    },
+    "B017": {
+      "originalId": "Bdcm",
+      "modifications": {
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\AntiMagicShell\\AntiMagicShell.mdl"
+          }
+        },
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3749"
+          }
+        }
+      }
+    },
+    "B018": {
+      "originalId": "Bdcm",
+      "modifications": {
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Undead\\AntiMagicShell\\AntiMagicShell.mdl"
+          }
+        },
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3750"
+          }
+        }
+      }
+    },
+    "B019": {
+      "originalId": "BOsf",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3975"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNZombie.blp"
+          }
+        }
+      }
+    },
+    "B01A": {
+      "originalId": "Bbsk",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3995"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3996"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3997"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Objects\\Spawnmodels\\Other\\HumanBloodCinematicEffect\\HumanBloodCinematicEffect.mdl"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 5
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "hand,left"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "hand,right"
+          }
+        },
+        "fta2": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "chest"
+          }
+        },
+        "fta3": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,left"
+          }
+        },
+        "fta4": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,right"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNCannibalize.blp"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_3998"
+          }
+        }
+      }
+    },
+    "B01B": {
+      "originalId": "Binv",
+      "modifications": {
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4000"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4001"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBanish.blp"
+          }
+        }
+      }
+    },
+    "B01C": {
+      "originalId": "BNab",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4071"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4072"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4073"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": ""
+          }
+        }
+      }
+    },
+    "B01D": {
+      "originalId": "Broa",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4075"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4077"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4078"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Items\\AIda\\AIdaTarget.mdl"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNLocustSwarm.blp"
+          }
+        }
+      }
+    },
+    "B01E": {
+      "originalId": "Bspe",
+      "modifications": {
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 2
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Items\\AIsp\\SpeedTarget.mdl"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4094"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5166"
+          }
+        }
+      }
+    },
+    "B01F": {
+      "originalId": "BNpa",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4120"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4121"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4122"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNQuillSprayOff.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\SoulBurn\\SoulBurnbuff.mdl"
+          }
+        }
+      }
+    },
+    "B01G": {
+      "originalId": "BNpa",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4123"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4124"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNOrbofSlowness.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\SoulBurn\\SoulBurnbuff.mdl"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4125"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4126"
+          }
+        }
+      }
+    },
+    "B01H": {
+      "originalId": "Bbsk",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4201"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4202"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4203"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Orc\\Bloodlust\\BloodlustTarget.mdl"
+          }
+        },
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 5
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "hand,left"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "hand,right"
+          }
+        },
+        "fta2": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "chest"
+          }
+        },
+        "fta3": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,left"
+          }
+        },
+        "fta4": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,right"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNBearBlink.blp"
+          }
+        }
+      }
+    },
+    "B01I": {
+      "originalId": "BNsg",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4259"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4260"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4261"
+          }
+        }
+      }
+    },
+    "B01J": {
+      "originalId": "BUau",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4269"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4270"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4271"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNCorrosiveBreath.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Human\\Thunderclap\\ThunderclapTarget.mdl"
+          }
+        }
+      }
+    },
+    "B01K": {
+      "originalId": "BUau",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4322"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\PassiveButtons\\PASBTNCorrosiveBreath.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4323"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4324"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\PoisonSting\\PoisonStingTarget.mdl"
+          }
+        }
+      }
+    },
+    "B01L": {
+      "originalId": "BHds",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4483"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4484"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4485"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNEvasion.blp"
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Spells\\Other\\ImmolationRed\\ImmolationRedTarget.mdl"
+          }
+        }
+      }
+    },
+    "B01M": {
+      "originalId": "Bspl",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4477"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNStasisTrap.blp"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4487"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4479"
+          }
+        }
+      }
+    },
+    "B01O": {
+      "originalId": "BNms",
+      "modifications": {
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4490"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4491"
+          }
+        }
+      }
+    },
+    "B01N": {
+      "originalId": "BNba",
+      "modifications": {
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNStrongDrink.blp"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4501"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4494"
+          }
+        }
+      }
+    },
+    "B01P": {
+      "originalId": "BEim",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4720"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4721"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4722"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSpellBreakerMagicUnDefend.blp"
+          }
+        }
+      }
+    },
+    "B01Q": {
+      "originalId": "Bvul",
+      "modifications": {
+        "fnam": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4723"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4724"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_4725"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNSpellBreakerMagicDefend.blp"
+          }
+        }
+      }
+    },
+    "B01R": {
+      "originalId": "Bspe",
+      "modifications": {
+        "ftac": {
+          "type": "INTEGER",
+          "dataPointer": -1,
+          "values": {
+            "-1": 3
+          }
+        },
+        "ftat": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "Abilities\\Weapons\\PhoenixMissile\\Phoenix_Missile_mini.mdl"
+          }
+        },
+        "fnsf": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5169"
+          }
+        },
+        "fube": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5170"
+          }
+        },
+        "ftip": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "TRIGSTR_5171"
+          }
+        },
+        "fart": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "ReplaceableTextures\\CommandButtons\\BTNGlove.blp"
+          }
+        },
+        "fta0": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "origin"
+          }
+        },
+        "fta1": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,left"
+          }
+        },
+        "fta2": {
+          "type": "STRING",
+          "dataPointer": -1,
+          "values": {
+            "-1": "foot,right"
+          }
+        }
+      }
+    }
+  }
+}

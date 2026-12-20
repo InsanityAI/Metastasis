@@ -1,1 +1,10 @@
-{"name":"Blackout","contentType":"VARIABLE","type":"boolean","isArray":false,"arrayLength":1,"isInitialized":false,"initialValue":""}
+{
+  "name": "Blackout",
+  "contentType": "VARIABLE",
+  "type": "boolean",
+  "userDefined": true,
+  "isArray": false,
+  "arrayLength": 1,
+  "isInitialized": false,
+  "initialValue": ""
+}

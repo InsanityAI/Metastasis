@@ -1,1 +1,224 @@
-{"original":{},"custom":{"R000:Rhri":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_620"},{"id":"ghk1","type":"string","level":1,"column":0,"value":"TRIGSTR_1708"},{"id":"gtp1","type":"string","level":1,"column":0,"value":"TRIGSTR_1413"},{"id":"gub1","type":"string","level":1,"column":0,"value":"TRIGSTR_621"}],"R001:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1403"}],"R002:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1405"}],"R003:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1407"}],"R004:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1409"}],"R005:Rhri":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1411"},{"id":"ghk1","type":"string","level":1,"column":0,"value":"TRIGSTR_5224"},{"id":"gtp1","type":"string","level":1,"column":0,"value":"TRIGSTR_1875"},{"id":"gub1","type":"string","level":1,"column":0,"value":"TRIGSTR_1414"}],"R006:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1536"}],"R007:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1538"}],"R008:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1540"}],"R009:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_1876"}],"R00A:Rhar":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_3119"}],"R00B:Rhme":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_3162"},{"id":"gtp1","type":"string","level":1,"column":0,"value":""},{"id":"gub1","type":"string","level":1,"column":0,"value":""},{"id":"gar1","type":"string","level":1,"column":0,"value":"ReplaceableTextures\\CommandButtons\\BTNNaturesBlessing.blp"}],"R00C:Rhar":[{"id":"gnam","type":"string","level":1,"column":0,"value":"TRIGSTR_3920"}]}}
+{
+  "original": {},
+  "custom": {
+    "R000": {
+      "originalId": "Rhri",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_620"
+          }
+        },
+        "ghk1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1708"
+          }
+        },
+        "gtp1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1413"
+          }
+        },
+        "gub1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_621"
+          }
+        }
+      }
+    },
+    "R001": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1403"
+          }
+        }
+      }
+    },
+    "R002": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1405"
+          }
+        }
+      }
+    },
+    "R003": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1407"
+          }
+        }
+      }
+    },
+    "R004": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1409"
+          }
+        }
+      }
+    },
+    "R005": {
+      "originalId": "Rhri",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1411"
+          }
+        },
+        "ghk1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_5224"
+          }
+        },
+        "gtp1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1875"
+          }
+        },
+        "gub1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1414"
+          }
+        }
+      }
+    },
+    "R006": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1536"
+          }
+        }
+      }
+    },
+    "R007": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1538"
+          }
+        }
+      }
+    },
+    "R008": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1540"
+          }
+        }
+      }
+    },
+    "R009": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_1876"
+          }
+        }
+      }
+    },
+    "R00A": {
+      "originalId": "Rhar",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_3119"
+          }
+        }
+      }
+    },
+    "R00B": {
+      "originalId": "Rhme",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_3162"
+          }
+        },
+        "gtp1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": ""
+          }
+        },
+        "gub1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": ""
+          }
+        },
+        "gar1": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "ReplaceableTextures\\CommandButtons\\BTNNaturesBlessing.blp"
+          }
+        }
+      }
+    },
+    "R00C": {
+      "originalId": "Rhar",
+      "modifications": {
+        "gnam": {
+          "type": "STRING",
+          "dataPointer": 0,
+          "values": {
+            "1": "TRIGSTR_3920"
+          }
+        }
+      }
+    }
+  }
+}
