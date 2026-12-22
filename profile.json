@@ -1,6 +1,6 @@
 {
-  "w3eFormatVersion": 12,
-  "unitsDooFormatVersion": 9,
+  "w3eFormatVersion": 11,
+  "unitsDooFormatVersion": 8,
   "unitsDooFormatSubversion": 11,
   "dooFormatVersion": 8,
   "dooFormatSubversion": 11,
@@ -8,7 +8,7 @@
   "w3rFormatVersion": 5,
   "w3cFormatVersion": 0,
   "w3sFormatVersion": 3,
-  "objectFormatVersion": 2,
+  "objectFormatVersion": 3,
   "editorVersion": 6115,
   "impFormatVersion": 1,
   "wtgFormatVersion": 7,
@@ -16,7 +16,7 @@
   "wtgVariableFormatVersion": 2,
   "wctFormatVersion": 2147483652,
   "wctFormatSubversion": 1,
-  "w3iFormatVersion": 33,
+  "w3iFormatVersion": 31,
   "mmpFormatVersion": 0,
   "wpmFormatVersion": 0
 }

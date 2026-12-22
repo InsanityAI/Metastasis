@@ -1,12 +1,11 @@
 {
-  "mapVersion": 7165,
+  "mapVersion": 7167,
   "gameVersion": {
-    "major": 1,
-    "minor": 36,
-    "patch": 2,
-    "build": 21230
+    "major": 3,
+    "minor": 0,
+    "patch": 1,
+    "build": 24371
   },
-  "editorVersion": 6115,
   "scriptLanguage": "JASS",
   "assetMode": {
     "SD": true,
@@ -124,7 +123,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_001",
+      "name": "TRIGSTR_5413",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -152,7 +151,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_028",
+      "name": "TRIGSTR_5414",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -180,7 +179,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_029",
+      "name": "TRIGSTR_5415",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -208,7 +207,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_030",
+      "name": "TRIGSTR_5416",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -236,7 +235,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_031",
+      "name": "TRIGSTR_5417",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -264,7 +263,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_032",
+      "name": "TRIGSTR_5418",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -292,7 +291,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_033",
+      "name": "TRIGSTR_5419",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -320,7 +319,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_034",
+      "name": "TRIGSTR_5420",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -348,7 +347,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_035",
+      "name": "TRIGSTR_5421",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -376,7 +375,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_036",
+      "name": "TRIGSTR_5422",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -404,7 +403,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_037",
+      "name": "TRIGSTR_5423",
       "startLocation": {
         "x": -5376,
         "y": 6912,
@@ -432,7 +431,7 @@
       "type": "HUMAN",
       "race": "HUMAN",
       "raceCrest": "SELECTED_RACE",
-      "name": "STR_038",
+      "name": "TRIGSTR_5424",
       "startLocation": {
         "x": -5376,
         "y": 6912,

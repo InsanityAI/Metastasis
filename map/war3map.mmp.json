@@ -3,19 +3,7 @@
     "iconType": "PLAYER_START",
     "x": 86,
     "y": 74,
-    "color": "#ffff0303"
-  },
-  {
-    "iconType": "PLAYER_START",
-    "x": 86,
-    "y": 74,
     "color": "#ff0042ff"
-  },
-  {
-    "iconType": "PLAYER_START",
-    "x": 86,
-    "y": 74,
-    "color": "#ff1be7ba"
   },
   {
     "iconType": "PLAYER_START",
@@ -70,5 +58,17 @@
     "x": 86,
     "y": 74,
     "color": "#ff4f2b05"
+  },
+  {
+    "iconType": "PLAYER_START",
+    "x": 86,
+    "y": 74,
+    "color": "#ff1be7ba"
+  },
+  {
+    "iconType": "PLAYER_START",
+    "x": 86,
+    "y": 74,
+    "color": "#ffff0303"
   }
 ]

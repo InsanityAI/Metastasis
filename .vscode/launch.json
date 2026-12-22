@@ -14,16 +14,12 @@
         "triggerdata.txt",
         "--si",
         "--cod",
-        // "--chunkify",
+        "--chunkify",
         "--cse",
         ".j",
         "war2text",
-        "--chunk-size",
-        "5,5,0,0",
         "build.w3x",
-        "map",
-        "--gtp",
-        "./profile.json"
+        "map"
       ]
     },
     {
@@ -38,13 +34,13 @@
         "./triggerdata.txt",
         "--si",
         "--cod",
-        // "--chunkify",
+        "--chunkify",
         "--cse",
         ".j",
         "text2war",
         "map",
         "build.w3x",
-        "./profile.json"
+        "latest"
       ]
     }
   ]

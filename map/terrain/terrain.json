@@ -1,0 +1,36 @@
+{
+  "tileset": "DALARAN_RUINS",
+  "customTileset": true,
+  "tilePalette": [
+    "Jdrt",
+    "Ydtr",
+    "Yblm",
+    "Ybtl",
+    "Jsqd",
+    "Yrtl",
+    "Ywmb",
+    "Vcbp",
+    "Idki",
+    "Xhdg",
+    "Agrd",
+    "Alvd",
+    "Vrck",
+    "Vgrt"
+  ],
+  "cliffTilePalette": [
+    "CJdi",
+    "CJsq",
+    "CVgr"
+  ],
+  "map": {
+    "sizeX": 256,
+    "sizeY": 256,
+    "offsetX": -16384,
+    "offsetY": -16384
+  },
+  "cameras": [],
+  "regions": [],
+  "doodads": [],
+  "specialDoodads": [],
+  "units": []
+}
